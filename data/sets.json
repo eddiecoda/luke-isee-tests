@@ -2672,6 +2672,572 @@
      "feedback": "Equilateral means all three sides are equal (and all three angles are 60°). Exactly two equal sides describes an isosceles triangle."
     }
    ]
+  },
+  {
+   "id": "isee-common-vocab-4",
+   "section": "Common Vocab",
+   "title": "Luke ISEE Lower — Common Vocab Test 4",
+   "subtitle": "ISEE Lower — common vocabulary, means most nearly",
+   "questions": [
+    {
+     "prompt": "1. The word CORDIAL means most nearly —",
+     "options": [
+      "rude",
+      "friendly",
+      "formal",
+      "tired"
+     ],
+     "correct": "friendly",
+     "feedback": "Cordial means warm and friendly in manner."
+    },
+    {
+     "prompt": "2. The word EMIT means most nearly —",
+     "options": [
+      "take in",
+      "collect",
+      "give off",
+      "hide"
+     ],
+     "correct": "give off",
+     "feedback": "To emit is to give off or send out, like light or heat."
+    },
+    {
+     "prompt": "3. The word SOLITUDE means most nearly —",
+     "options": [
+      "crowd",
+      "friendship",
+      "silence",
+      "being alone"
+     ],
+     "correct": "being alone",
+     "feedback": "Solitude is the state of being alone."
+    },
+    {
+     "prompt": "4. The word TERRAIN means most nearly —",
+     "options": [
+      "land",
+      "weather",
+      "ocean",
+      "border"
+     ],
+     "correct": "land",
+     "feedback": "Terrain is the land and its physical features."
+    },
+    {
+     "prompt": "5. The word ADHESIVE means most nearly —",
+     "options": [
+      "slippery",
+      "sticky",
+      "smooth",
+      "liquid"
+     ],
+     "correct": "sticky",
+     "feedback": "An adhesive is sticky — it makes things stick together."
+    },
+    {
+     "prompt": "6. The word DEBATE means most nearly —",
+     "options": [
+      "agreement",
+      "speech",
+      "discussion",
+      "vote"
+     ],
+     "correct": "discussion",
+     "feedback": "A debate is a discussion where opposing views are argued."
+    },
+    {
+     "prompt": "7. The word ADEQUATE means most nearly —",
+     "options": [
+      "excellent",
+      "scarce",
+      "extra",
+      "enough"
+     ],
+     "correct": "enough",
+     "feedback": "Adequate means enough — sufficient for what is needed."
+    },
+    {
+     "prompt": "8. The word ASSOCIATION means most nearly —",
+     "options": [
+      "partnership",
+      "rivalry",
+      "meeting",
+      "building"
+     ],
+     "correct": "partnership",
+     "feedback": "An association is a partnership or organization of people joined for a purpose."
+    },
+    {
+     "prompt": "9. The word ASTOUND means most nearly —",
+     "options": [
+      "bore",
+      "amaze",
+      "confuse",
+      "please"
+     ],
+     "correct": "amaze",
+     "feedback": "To astound is to amaze or shock with surprise."
+    },
+    {
+     "prompt": "10. The word BLUNDER means most nearly —",
+     "options": [
+      "great success",
+      "clever plan",
+      "careless mistake",
+      "small gift"
+     ],
+     "correct": "careless mistake",
+     "feedback": "A blunder is a careless mistake."
+    },
+    {
+     "prompt": "11. The word BOUNTIFUL means most nearly —",
+     "options": [
+      "scarce",
+      "expensive",
+      "temporary",
+      "plentiful"
+     ],
+     "correct": "plentiful",
+     "feedback": "Bountiful means plentiful — a generous amount."
+    },
+    {
+     "prompt": "12. The word BRILLIANT means most nearly —",
+     "options": [
+      "very bright",
+      "dim",
+      "smooth",
+      "narrow"
+     ],
+     "correct": "very bright",
+     "feedback": "Brilliant means very bright, shining or vivid."
+    },
+    {
+     "prompt": "13. The word CEASE means most nearly —",
+     "options": [
+      "start",
+      "stop",
+      "repeat",
+      "watch"
+     ],
+     "correct": "stop",
+     "feedback": "To cease is to stop."
+    },
+    {
+     "prompt": "14. The word CHAOS means most nearly —",
+     "options": [
+      "calm",
+      "silence",
+      "disorder",
+      "darkness"
+     ],
+     "correct": "disorder",
+     "feedback": "Chaos is total disorder and confusion."
+    },
+    {
+     "prompt": "15. The word CHARACTERISTIC means most nearly —",
+     "options": [
+      "mistake",
+      "habit",
+      "opinion",
+      "feature"
+     ],
+     "correct": "feature",
+     "feedback": "A characteristic is a feature or quality that belongs to a person or thing."
+    },
+    {
+     "prompt": "16. The word CHRONIC means most nearly —",
+     "options": [
+      "long-lasting",
+      "brief",
+      "rare",
+      "sudden"
+     ],
+     "correct": "long-lasting",
+     "feedback": "Chronic means long-lasting or constantly recurring."
+    },
+    {
+     "prompt": "17. The word COMBINATION means most nearly —",
+     "options": [
+      "separation",
+      "mixture",
+      "single item",
+      "copy"
+     ],
+     "correct": "mixture",
+     "feedback": "A combination is a mixture of things joined together."
+    },
+    {
+     "prompt": "18. The word COMMOTION means most nearly —",
+     "options": [
+      "calm",
+      "whisper",
+      "uproar",
+      "parade"
+     ],
+     "correct": "uproar",
+     "feedback": "A commotion is an uproar — noisy disturbance and confusion."
+    },
+    {
+     "prompt": "19. The word COMPOSE means most nearly —",
+     "options": [
+      "erase",
+      "read",
+      "sing",
+      "write"
+     ],
+     "correct": "write",
+     "feedback": "To compose is to write or create, such as music or a letter."
+    },
+    {
+     "prompt": "20. The word CONCEPT means most nearly —",
+     "options": [
+      "idea",
+      "object",
+      "fact",
+      "story"
+     ],
+     "correct": "idea",
+     "feedback": "A concept is an idea or notion."
+    },
+    {
+     "prompt": "21. The word CONFIRM means most nearly —",
+     "options": [
+      "deny",
+      "prove true",
+      "question",
+      "guess"
+     ],
+     "correct": "prove true",
+     "feedback": "To confirm is to establish something as true."
+    },
+    {
+     "prompt": "22. The word CONSENT means most nearly —",
+     "options": [
+      "refuse",
+      "order",
+      "agree",
+      "ask"
+     ],
+     "correct": "agree",
+     "feedback": "To consent is to agree to something."
+    },
+    {
+     "prompt": "23. The word CONTAGIOUS means most nearly —",
+     "options": [
+      "contained",
+      "harmless",
+      "rare",
+      "spreading"
+     ],
+     "correct": "spreading",
+     "feedback": "Contagious means spreading from one person to another."
+    },
+    {
+     "prompt": "24. The word CONTRIBUTE means most nearly —",
+     "options": [
+      "give",
+      "take",
+      "keep",
+      "borrow"
+     ],
+     "correct": "give",
+     "feedback": "To contribute is to give something toward a common effort."
+    },
+    {
+     "prompt": "25. The word COUNSEL means most nearly —",
+     "options": [
+      "order",
+      "advice",
+      "question",
+      "silence"
+     ],
+     "correct": "advice",
+     "feedback": "Counsel is advice given to guide someone."
+    }
+   ]
+  },
+  {
+   "id": "isee-common-vocab-5",
+   "section": "Common Vocab",
+   "title": "Luke ISEE Lower — Common Vocab Test 5",
+   "subtitle": "ISEE Lower — common vocabulary, means most nearly",
+   "questions": [
+    {
+     "prompt": "1. The word CRUCIAL means most nearly —",
+     "options": [
+      "unimportant",
+      "ordinary",
+      "very important",
+      "expensive"
+     ],
+     "correct": "very important",
+     "feedback": "Crucial means very important or decisive."
+    },
+    {
+     "prompt": "2. The word CUNNING means most nearly —",
+     "options": [
+      "honest",
+      "clumsy",
+      "gentle",
+      "sly"
+     ],
+     "correct": "sly",
+     "feedback": "Cunning means sly — clever at deceiving others."
+    },
+    {
+     "prompt": "3. The word CURRENT means most nearly —",
+     "options": [
+      "present-day",
+      "ancient",
+      "future",
+      "famous"
+     ],
+     "correct": "present-day",
+     "feedback": "Current means present-day — happening now."
+    },
+    {
+     "prompt": "4. The word DECLINE means most nearly —",
+     "options": [
+      "increase",
+      "decrease",
+      "remain",
+      "appear"
+     ],
+     "correct": "decrease",
+     "feedback": "To decline here means to decrease or go down."
+    },
+    {
+     "prompt": "5. The word DEDICATE means most nearly —",
+     "options": [
+      "abandon",
+      "borrow",
+      "devote",
+      "delay"
+     ],
+     "correct": "devote",
+     "feedback": "To dedicate is to devote time or effort to a purpose."
+    },
+    {
+     "prompt": "6. The word DELICATE means most nearly —",
+     "options": [
+      "sturdy",
+      "heavy",
+      "rough",
+      "easily broken"
+     ],
+     "correct": "easily broken",
+     "feedback": "Delicate means easily broken or damaged; fragile."
+    },
+    {
+     "prompt": "7. The word DENSE means most nearly —",
+     "options": [
+      "thick",
+      "thin",
+      "empty",
+      "bright"
+     ],
+     "correct": "thick",
+     "feedback": "Dense means thick — packed closely together."
+    },
+    {
+     "prompt": "8. The word DEVOTION means most nearly —",
+     "options": [
+      "betrayal",
+      "loyalty",
+      "curiosity",
+      "habit"
+     ],
+     "correct": "loyalty",
+     "feedback": "Devotion is loyalty and deep commitment."
+    },
+    {
+     "prompt": "9. The word DISPUTE means most nearly —",
+     "options": [
+      "agreement",
+      "meeting",
+      "argument",
+      "secret"
+     ],
+     "correct": "argument",
+     "feedback": "A dispute is an argument or disagreement."
+    },
+    {
+     "prompt": "10. The word DISTORT means most nearly —",
+     "options": [
+      "straighten",
+      "copy",
+      "clean",
+      "twist"
+     ],
+     "correct": "twist",
+     "feedback": "To distort is to twist something out of its true shape or meaning."
+    },
+    {
+     "prompt": "11. The word DIVERSITY means most nearly —",
+     "options": [
+      "variety",
+      "sameness",
+      "wealth",
+      "silence"
+     ],
+     "correct": "variety",
+     "feedback": "Diversity is variety — a range of different things."
+    },
+    {
+     "prompt": "12. The word DONATE means most nearly —",
+     "options": [
+      "take",
+      "give",
+      "sell",
+      "keep"
+     ],
+     "correct": "give",
+     "feedback": "To donate is to give something away for a good cause."
+    },
+    {
+     "prompt": "13. The word DRIZZLE means most nearly —",
+     "options": [
+      "pour",
+      "freeze",
+      "rain lightly",
+      "shine"
+     ],
+     "correct": "rain lightly",
+     "feedback": "To drizzle is to rain lightly in fine drops."
+    },
+    {
+     "prompt": "14. The word DWINDLE means most nearly —",
+     "options": [
+      "grow",
+      "remain",
+      "speed up",
+      "shrink"
+     ],
+     "correct": "shrink",
+     "feedback": "To dwindle is to shrink or decrease little by little."
+    },
+    {
+     "prompt": "15. The word EFFECT means most nearly —",
+     "options": [
+      "result",
+      "cause",
+      "effort",
+      "habit"
+     ],
+     "correct": "result",
+     "feedback": "An effect is a result — what happens because of a cause."
+    },
+    {
+     "prompt": "16. The word EFFECTIVE means most nearly —",
+     "options": [
+      "useless",
+      "successful",
+      "expensive",
+      "ordinary"
+     ],
+     "correct": "successful",
+     "feedback": "Effective means successful in producing the wanted result."
+    },
+    {
+     "prompt": "17. The word EMBARK means most nearly —",
+     "options": [
+      "return",
+      "rest",
+      "begin a journey",
+      "watch"
+     ],
+     "correct": "begin a journey",
+     "feedback": "To embark is to begin a journey or a new course of action."
+    },
+    {
+     "prompt": "18. The word EMERGE means most nearly —",
+     "options": [
+      "hide",
+      "enter",
+      "sleep",
+      "come out"
+     ],
+     "correct": "come out",
+     "feedback": "To emerge is to come out into view."
+    },
+    {
+     "prompt": "19. The word EMPOWER means most nearly —",
+     "options": [
+      "give power to",
+      "weaken",
+      "order",
+      "watch"
+     ],
+     "correct": "give power to",
+     "feedback": "To empower is to give someone power or authority."
+    },
+    {
+     "prompt": "20. The word ENCOMPASS means most nearly —",
+     "options": [
+      "exclude",
+      "include",
+      "divide",
+      "describe"
+     ],
+     "correct": "include",
+     "feedback": "To encompass is to include or surround."
+    },
+    {
+     "prompt": "21. The word ENHANCE means most nearly —",
+     "options": [
+      "worsen",
+      "copy",
+      "improve",
+      "hide"
+     ],
+     "correct": "improve",
+     "feedback": "To enhance is to improve or increase something."
+    },
+    {
+     "prompt": "22. The word ENLIST means most nearly —",
+     "options": [
+      "quit",
+      "watch",
+      "train",
+      "sign up"
+     ],
+     "correct": "sign up",
+     "feedback": "To enlist is to sign up, especially for the military or a cause."
+    },
+    {
+     "prompt": "23. The word ENRICH means most nearly —",
+     "options": [
+      "make better",
+      "spoil",
+      "empty",
+      "divide"
+     ],
+     "correct": "make better",
+     "feedback": "To enrich is to make something better or richer."
+    },
+    {
+     "prompt": "24. The word ENTIRETY means most nearly —",
+     "options": [
+      "a part",
+      "the whole",
+      "the end",
+      "a copy"
+     ],
+     "correct": "the whole",
+     "feedback": "The entirety is the whole of something, all of it."
+    },
+    {
+     "prompt": "25. The word ESCALATE means most nearly —",
+     "options": [
+      "drop",
+      "pause",
+      "increase rapidly",
+      "repeat"
+     ],
+     "correct": "increase rapidly",
+     "feedback": "To escalate is to increase rapidly."
+    }
+   ]
   }
  ]
 }
