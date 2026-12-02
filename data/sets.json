@@ -3867,6 +3867,179 @@
      "feedback": "Graceful means elegant and smooth in movement, like a dancer."
     }
    ]
+  },
+  {
+   "id": "isee-ma-set-13",
+   "section": "Math Achievement (MA)",
+   "title": "Luke ISEE Lower — Mathematics Achievement — Set 13",
+   "subtitle": "ISEE Lower — mathematics achievement (replacement for Set 11)",
+   "questions": [
+    {
+     "prompt": "1. A parallelogram has sides of 9 cm and 6 cm. What is its perimeter?",
+     "options": [
+      "30 cm",
+      "54 cm",
+      "15 cm",
+      "36 cm"
+     ],
+     "correct": "30 cm",
+     "feedback": "Perimeter is the distance AROUND: opposite sides are equal, so add 9 + 6 + 9 + 6 = 30 cm. 54 is the area (9 × 6) — multiplying gives area, not perimeter."
+    },
+    {
+     "prompt": "2. A garden is shaped like a parallelogram with sides of 8 meters and 5 meters. How many meters of fencing are needed to go all the way around it?",
+     "options": [
+      "13 meters",
+      "26 meters",
+      "40 meters",
+      "21 meters"
+     ],
+     "correct": "26 meters",
+     "feedback": "Fencing goes around the outside, so this is perimeter: 8 + 5 + 8 + 5 = 26 meters. 40 would be the area inside the garden."
+    },
+    {
+     "prompt": "3. A rectangle is 12 inches long and 7 inches wide. What is its perimeter?",
+     "options": [
+      "84 inches",
+      "19 inches",
+      "38 inches",
+      "40 inches"
+     ],
+     "correct": "38 inches",
+     "feedback": "Add all four sides: 12 + 7 + 12 + 7 = 38 inches. 84 is the area (12 × 7)."
+    },
+    {
+     "prompt": "4. A square has sides of 6 cm. What is its perimeter?",
+     "options": [
+      "36 cm",
+      "12 cm",
+      "18 cm",
+      "24 cm"
+     ],
+     "correct": "24 cm",
+     "feedback": "A square has 4 equal sides: 6 + 6 + 6 + 6 = 24 cm. 36 is its area (6 × 6). Perimeter adds; area multiplies."
+    },
+    {
+     "prompt": "5. A point starts at (4, 2). It moves 2 units to the right and 3 units up. Where does it end?",
+     "options": [
+      "(6, 5)",
+      "(2, 5)",
+      "(6, −1)",
+      "(4, 5)"
+     ],
+     "correct": "(6, 5)",
+     "feedback": "Right adds to the first number: 4 + 2 = 6. Up adds to the second: 2 + 3 = 5. The point ends at (6, 5)."
+    },
+    {
+     "prompt": "6. How many grams are in 4.5 kilograms?",
+     "options": [
+      "450 grams",
+      "4,500 grams",
+      "45,000 grams",
+      "4,050 grams"
+     ],
+     "correct": "4,500 grams",
+     "feedback": "Each kilogram is 1,000 grams: 4.5 × 1,000 = 4,500 grams."
+    },
+    {
+     "prompt": "7. Which statement about an equilateral triangle is TRUE?",
+     "options": [
+      "It has one right angle",
+      "It has exactly two equal sides",
+      "All three of its angles measure 60°",
+      "One of its angles is obtuse"
+     ],
+     "correct": "All three of its angles measure 60°",
+     "feedback": "All three angles of an equilateral triangle are equal, and 180° ÷ 3 = 60° each. Exactly two equal sides would be isosceles."
+    },
+    {
+     "prompt": "8. What is 7 1/3 − 2 2/3?",
+     "options": [
+      "5 1/3",
+      "4 1/3",
+      "5 2/3",
+      "4 2/3"
+     ],
+     "correct": "4 2/3",
+     "feedback": "1/3 is too small to subtract 2/3, so borrow 1 from the 7: 7 1/3 becomes 6 4/3. Then 6 4/3 − 2 2/3 = 4 2/3."
+    },
+    {
+     "prompt": "9. What is 30% of 60?",
+     "options": [
+      "18",
+      "20",
+      "30",
+      "24"
+     ],
+     "correct": "18",
+     "feedback": "10% of 60 is 6, so 30% is 3 × 6 = 18."
+    },
+    {
+     "prompt": "10. A triangle has a base of 12 cm and a height of 5 cm. What is its area?",
+     "options": [
+      "60 square cm",
+      "30 square cm",
+      "17 square cm",
+      "34 square cm"
+     ],
+     "correct": "30 square cm",
+     "feedback": "Area of a triangle is (base × height) ÷ 2 = (12 × 5) ÷ 2 = 30 square cm. 60 forgets the ÷ 2."
+    },
+    {
+     "prompt": "11. If n = 4, what is the value of 5n − 7?",
+     "options": [
+      "27",
+      "9",
+      "13",
+      "17"
+     ],
+     "correct": "13",
+     "feedback": "5n means 5 × 4 = 20, then 20 − 7 = 13."
+    },
+    {
+     "prompt": "12. What is the value of 24 ÷ 4 × 2?",
+     "options": [
+      "3",
+      "48",
+      "8",
+      "12"
+     ],
+     "correct": "12",
+     "feedback": "Multiplication and division go left to right: 24 ÷ 4 = 6, then 6 × 2 = 12. (Doing 4 × 2 first would wrongly give 3.)"
+    },
+    {
+     "prompt": "13. What is the mean (average) of 8, 12, 15, 9, and 11?",
+     "options": [
+      "11",
+      "12",
+      "10",
+      "13"
+     ],
+     "correct": "11",
+     "feedback": "Add them: 8 + 12 + 15 + 9 + 11 = 55. Divide by 5 numbers: 55 ÷ 5 = 11."
+    },
+    {
+     "prompt": "14. What is the next number in the pattern 4, 7, 13, 25, 49, …?",
+     "options": [
+      "98",
+      "97",
+      "73",
+      "85"
+     ],
+     "correct": "97",
+     "feedback": "The gaps double: +3, +6, +12, +24, so the next gap is +48: 49 + 48 = 97."
+    },
+    {
+     "prompt": "15. What is 2/3 of 24?",
+     "options": [
+      "12",
+      "18",
+      "16",
+      "8"
+     ],
+     "correct": "16",
+     "feedback": "One third of 24 is 24 ÷ 3 = 8, so two thirds is 2 × 8 = 16."
+    }
+   ]
   }
  ]
 }
