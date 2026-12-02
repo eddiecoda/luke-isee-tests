@@ -4040,6 +4040,300 @@
      "feedback": "One third of 24 is 24 ÷ 3 = 8, so two thirds is 2 × 8 = 16."
     }
    ]
+  },
+  {
+   "id": "isee-vr-set-9",
+   "section": "Verbal Reasoning (VR)",
+   "title": "Luke ISEE Lower — Verbal Reasoning — Set 9",
+   "subtitle": "ISEE Lower — synonyms & sentence completion (replacement for Set 8)",
+   "questions": [
+    {
+     "prompt": "1. The word ANCIENT means most nearly —",
+     "options": [
+      "very old",
+      "very large",
+      "very strong",
+      "very valuable"
+     ],
+     "correct": "very old",
+     "feedback": "Ancient is about AGE, not size: something ancient is very old. A mountain can be both, but the word itself means old."
+    },
+    {
+     "prompt": "2. The word ENORMOUS means most nearly —",
+     "options": [
+      "very old",
+      "very large",
+      "very heavy",
+      "very loud"
+     ],
+     "correct": "very large",
+     "feedback": "Enormous is about SIZE: very large. (This is the word that means what you picked for ancient — keep the two apart: ancient = old, enormous = large.)"
+    },
+    {
+     "prompt": "3. The word VAST means most nearly —",
+     "options": [
+      "very old",
+      "completely empty",
+      "huge in size",
+      "far away"
+     ],
+     "correct": "huge in size",
+     "feedback": "Vast describes how big something is — a vast desert stretches on and on."
+    },
+    {
+     "prompt": "4. The word ELDERLY means most nearly —",
+     "options": [
+      "wise",
+      "tired",
+      "kind",
+      "old"
+     ],
+     "correct": "old",
+     "feedback": "Elderly describes a person who is old in age."
+    },
+    {
+     "prompt": "5. The word ANTIQUE means most nearly —",
+     "options": [
+      "very old",
+      "brand new",
+      "very shiny",
+      "very heavy"
+     ],
+     "correct": "very old",
+     "feedback": "An antique is an object that is very old — that is what makes it an antique."
+    },
+    {
+     "prompt": "6. The word PRIMITIVE means most nearly —",
+     "options": [
+      "refined",
+      "simple",
+      "modern",
+      "complicated"
+     ],
+     "correct": "simple",
+     "feedback": "Primitive means simple and early, the opposite of refined or modern."
+    },
+    {
+     "prompt": "7. The word QUEST means most nearly —",
+     "options": [
+      "journey",
+      "question",
+      "search",
+      "prize"
+     ],
+     "correct": "search",
+     "feedback": "A quest is a search for something — the journey is just how you get there."
+    },
+    {
+     "prompt": "8. The word ESSENTIAL means most nearly —",
+     "options": [
+      "helpful",
+      "costly",
+      "extra",
+      "necessary"
+     ],
+     "correct": "necessary",
+     "feedback": "Essential means necessary — something you cannot do without. Helpful is weaker: helpful things are nice, essential things are required."
+    },
+    {
+     "prompt": "9. The word FRIGID means most nearly —",
+     "options": [
+      "very cold",
+      "very wet",
+      "very dark",
+      "very quiet"
+     ],
+     "correct": "very cold",
+     "feedback": "Frigid means extremely cold."
+    },
+    {
+     "prompt": "10. The word HESITATE means most nearly —",
+     "options": [
+      "rush ahead",
+      "pause before acting",
+      "refuse completely",
+      "ask for help"
+     ],
+     "correct": "pause before acting",
+     "feedback": "To hesitate is to pause before acting, often because you are unsure."
+    },
+    {
+     "prompt": "11. The word COMMENCE means most nearly —",
+     "options": [
+      "finish",
+      "watch",
+      "begin",
+      "repeat"
+     ],
+     "correct": "begin",
+     "feedback": "Commence is a formal word for begin."
+    },
+    {
+     "prompt": "12. The word DROWSY means most nearly —",
+     "options": [
+      "hungry",
+      "nervous",
+      "curious",
+      "sleepy"
+     ],
+     "correct": "sleepy",
+     "feedback": "Drowsy means sleepy, almost ready to fall asleep."
+    },
+    {
+     "prompt": "13. The word PECULIAR means most nearly —",
+     "options": [
+      "strange",
+      "ordinary",
+      "famous",
+      "careful"
+     ],
+     "correct": "strange",
+     "feedback": "Peculiar means strange or unusual."
+    },
+    {
+     "prompt": "14. For thirty years the ferry captain had crossed the bay in every kind of weather, and everyone in the harbor trusted his judgment. When he studied the dark clouds gathering that morning, the harbor master asked him to ———.",
+     "options": [
+      "describe how the clouds had formed",
+      "say whether the storm would reach the harbor",
+      "tell a story about a storm from long ago",
+      "name the kinds of clouds in the sky"
+     ],
+     "correct": "say whether the storm would reach the harbor",
+     "feedback": "The sentence spends its lines building up thirty years of watching weather patterns — the blank asks what all that experience lets him do: predict what is coming."
+    },
+    {
+     "prompt": "15. The old bridge looked ready to fall apart, but it was ——— and had carried heavy trucks safely for forty years.",
+     "options": [
+      "newly painted",
+      "the oldest in the county",
+      "sturdy",
+      "closed to all traffic"
+     ],
+     "correct": "sturdy",
+     "feedback": "The word BUT sets up a contrast with 'looked ready to fall apart': despite how it looked, it was sturdy. The oldest in the county may be true, but it does not answer the contrast."
+    },
+    {
+     "prompt": "16. The ice sculpture melted ——— in the hot sun, turning into a puddle within minutes.",
+     "options": [
+      "gradually",
+      "barely",
+      "seldom",
+      "rapidly"
+     ],
+     "correct": "rapidly",
+     "feedback": "'Within minutes' is the clue: it melted rapidly, not gradually."
+    },
+    {
+     "prompt": "17. Ana mailed the letter on Friday, so she was surprised when it arrived on Saturday, much ——— than she had expected.",
+     "options": [
+      "earlier",
+      "later",
+      "heavier",
+      "cheaper"
+     ],
+     "correct": "earlier",
+     "feedback": "Friday to Saturday is fast — the letter arrived earlier than expected."
+    },
+    {
+     "prompt": "18. Because the museum was free on Sundays, it was ——— with visitors by noon.",
+     "options": [
+      "empty",
+      "crowded",
+      "silent",
+      "closed"
+     ],
+     "correct": "crowded",
+     "feedback": "Free admission draws people in, so the museum was crowded."
+    },
+    {
+     "prompt": "19. The directions were so ——— that several students ended up doing the wrong page.",
+     "options": [
+      "clear",
+      "short",
+      "confusing",
+      "neat"
+     ],
+     "correct": "confusing",
+     "feedback": "Students did the wrong page because the directions were confusing."
+    },
+    {
+     "prompt": "20. Unlike the noisy cafeteria, the library was ———, and students went there to read in peace.",
+     "options": [
+      "crowded",
+      "busy",
+      "bright",
+      "peaceful"
+     ],
+     "correct": "peaceful",
+     "feedback": "Unlike the noisy cafeteria — the contrast calls for peaceful."
+    },
+    {
+     "prompt": "21. Every morning the gardener ——— the roses so that they would not dry out in the heat.",
+     "options": [
+      "watered",
+      "trimmed",
+      "painted",
+      "counted"
+     ],
+     "correct": "watered",
+     "feedback": "So they would not dry out — the gardener watered them."
+    },
+    {
+     "prompt": "22. After practicing the song for weeks, Mia played it ——— at the recital, without a single mistake.",
+     "options": [
+      "nervously",
+      "flawlessly",
+      "loudly",
+      "quickly"
+     ],
+     "correct": "flawlessly",
+     "feedback": "'Without a single mistake' restates the blank: she played it flawlessly."
+    },
+    {
+     "prompt": "23. The detective examined the footprints and the open window, hoping to ——— who had taken the missing keys.",
+     "options": [
+      "hide",
+      "forget",
+      "determine",
+      "blame"
+     ],
+     "correct": "determine",
+     "feedback": "Clues are gathered to determine — to figure out — who did it."
+    },
+    {
+     "prompt": "24. Since the bridge was closed for repairs, the school bus had to take a ——— route and arrived ten minutes late.",
+     "options": [
+      "shorter",
+      "familiar",
+      "quieter",
+      "longer"
+     ],
+     "correct": "longer",
+     "feedback": "A closed bridge forces a longer route — which is why the bus was late."
+    },
+    {
+     "prompt": "25. The puppy was so ——— that it chewed every shoe in the house and hid them in the yard.",
+     "options": [
+      "mischievous",
+      "sleepy",
+      "gentle",
+      "obedient"
+     ],
+     "correct": "mischievous",
+     "feedback": "Chewing and hiding shoes is mischievous behavior."
+    },
+    {
+     "prompt": "26. In the final chapter, the author finally ——— the mystery, revealing who had stolen the painting.",
+     "options": [
+      "deepened",
+      "solved",
+      "ignored",
+      "postponed"
+     ],
+     "correct": "solved",
+     "feedback": "Revealing who did it solves the mystery."
+    }
+   ]
   }
  ]
 }
