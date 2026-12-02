@@ -3584,6 +3584,289 @@
      "feedback": "Each foot is 12 inches: 4.5 × 12 = 54 inches. Multiply by 12 — do not just move the decimal point."
     }
    ]
+  },
+  {
+   "id": "isee-common-vocab-6",
+   "section": "Common Vocab",
+   "title": "Luke ISEE Lower — Common Vocab Test 6",
+   "subtitle": "ISEE Lower — common vocabulary, means most nearly (replacement for Test 5)",
+   "questions": [
+    {
+     "prompt": "1. The word DWINDLE means most nearly —",
+     "options": [
+      "shrink",
+      "multiply",
+      "glow",
+      "wander"
+     ],
+     "correct": "shrink",
+     "feedback": "To dwindle is to shrink — to get smaller little by little, like a pile of snow dwindling in the sun."
+    },
+    {
+     "prompt": "2. The word EFFECT means most nearly —",
+     "options": [
+      "cause",
+      "result",
+      "excuse",
+      "habit"
+     ],
+     "correct": "result",
+     "feedback": "An effect is a result — what happens because of something. (Affect is the action; effect is the outcome.)"
+    },
+    {
+     "prompt": "3. The word ENCOMPASS means most nearly —",
+     "options": [
+      "exclude",
+      "measure",
+      "include",
+      "divide"
+     ],
+     "correct": "include",
+     "feedback": "To encompass is to include or surround — the course encompasses every topic on the test."
+    },
+    {
+     "prompt": "4. The word ESTABLISH means most nearly —",
+     "options": [
+      "tear down",
+      "question",
+      "avoid",
+      "set up"
+     ],
+     "correct": "set up",
+     "feedback": "To establish is to set up or found something, like establishing a new club."
+    },
+    {
+     "prompt": "5. The word FABULOUS means most nearly —",
+     "options": [
+      "wonderful",
+      "ordinary",
+      "ancient",
+      "fragile"
+     ],
+     "correct": "wonderful",
+     "feedback": "Fabulous means wonderful or extraordinary — a fabulous prize is an amazing one."
+    },
+    {
+     "prompt": "6. The word FALTER means most nearly —",
+     "options": [
+      "hurry",
+      "stumble",
+      "shout",
+      "recover"
+     ],
+     "correct": "stumble",
+     "feedback": "To falter is to hesitate or stumble — to move or speak unsteadily, losing strength."
+    },
+    {
+     "prompt": "7. The word FASCINATE means most nearly —",
+     "options": [
+      "bore",
+      "frighten",
+      "charm",
+      "imitate"
+     ],
+     "correct": "charm",
+     "feedback": "To fascinate is to charm or strongly attract someone's interest."
+    },
+    {
+     "prompt": "8. The word FATHOM means most nearly —",
+     "options": [
+      "forget",
+      "doubt",
+      "measure",
+      "understand"
+     ],
+     "correct": "understand",
+     "feedback": "To fathom is to understand or make sense of something hard to grasp."
+    },
+    {
+     "prompt": "9. The word FINALIZE means most nearly —",
+     "options": [
+      "complete",
+      "begin",
+      "delay",
+      "announce"
+     ],
+     "correct": "complete",
+     "feedback": "To finalize is to complete or settle something — to put the last touches on it."
+    },
+    {
+     "prompt": "10. The word FLEE means most nearly —",
+     "options": [
+      "chase",
+      "escape",
+      "hide",
+      "march"
+     ],
+     "correct": "escape",
+     "feedback": "To flee is to run away or escape from danger."
+    },
+    {
+     "prompt": "11. The word FORAGE means most nearly —",
+     "options": [
+      "cook",
+      "store away",
+      "search for food",
+      "plant seeds"
+     ],
+     "correct": "search for food",
+     "feedback": "To forage is to search or rummage for food and supplies."
+    },
+    {
+     "prompt": "12. The word FORGE means most nearly —",
+     "options": [
+      "break apart",
+      "copy exactly",
+      "cool down",
+      "create"
+     ],
+     "correct": "create",
+     "feedback": "To forge is to make or create something by effort, the way a blacksmith forges a tool."
+    },
+    {
+     "prompt": "13. The word FORLORN means most nearly —",
+     "options": [
+      "lonely and sad",
+      "hopeful",
+      "angry",
+      "proud"
+     ],
+     "correct": "lonely and sad",
+     "feedback": "Forlorn means sad, lonely, and abandoned — a forlorn puppy waiting by the door."
+    },
+    {
+     "prompt": "14. The word FORMAL means most nearly —",
+     "options": [
+      "casual",
+      "proper",
+      "friendly",
+      "simple"
+     ],
+     "correct": "proper",
+     "feedback": "Formal means proper and official, following the rules — a formal dinner has set manners."
+    },
+    {
+     "prompt": "15. The word FRICTION means most nearly —",
+     "options": [
+      "smooth sliding",
+      "agreement",
+      "rubbing together",
+      "speed"
+     ],
+     "correct": "rubbing together",
+     "feedback": "Friction is the rubbing of one surface against another, which slows motion and makes heat."
+    },
+    {
+     "prompt": "16. The word FUNDAMENTAL means most nearly —",
+     "options": [
+      "optional",
+      "recent",
+      "minor",
+      "basic"
+     ],
+     "correct": "basic",
+     "feedback": "Fundamental means basic and central — the foundation everything else is built on."
+    },
+    {
+     "prompt": "17. The word FURY means most nearly —",
+     "options": [
+      "great anger",
+      "calm",
+      "deep sadness",
+      "wild joy"
+     ],
+     "correct": "great anger",
+     "feedback": "Fury is intense anger or rage."
+    },
+    {
+     "prompt": "18. The word GALLANT means most nearly —",
+     "options": [
+      "cowardly",
+      "brave and noble",
+      "rude",
+      "careless"
+     ],
+     "correct": "brave and noble",
+     "feedback": "Gallant means brave and noble, like a knight in a story."
+    },
+    {
+     "prompt": "19. The word GARMENT means most nearly —",
+     "options": [
+      "a type of food",
+      "a garden tool",
+      "a piece of clothing",
+      "a musical instrument"
+     ],
+     "correct": "a piece of clothing",
+     "feedback": "A garment is a piece of clothing, such as a coat or a dress."
+    },
+    {
+     "prompt": "20. The word GENUINE means most nearly —",
+     "options": [
+      "fake",
+      "expensive",
+      "damaged",
+      "real"
+     ],
+     "correct": "real",
+     "feedback": "Genuine means real — truly what it seems to be, not fake."
+    },
+    {
+     "prompt": "21. The word GESTURE means most nearly —",
+     "options": [
+      "a movement that expresses an idea",
+      "a spoken order",
+      "a written note",
+      "a loud noise"
+     ],
+     "correct": "a movement that expresses an idea",
+     "feedback": "A gesture is a movement of the hand or body that expresses an idea or feeling, like a wave or a shrug."
+    },
+    {
+     "prompt": "22. The word GLEE means most nearly —",
+     "options": [
+      "deep worry",
+      "great delight",
+      "quiet anger",
+      "tiredness"
+     ],
+     "correct": "great delight",
+     "feedback": "Glee is great delight or joy."
+    },
+    {
+     "prompt": "23. The word GLIMPSE means most nearly —",
+     "options": [
+      "a long stare",
+      "a loud shout",
+      "a quick look",
+      "a deep breath"
+     ],
+     "correct": "a quick look",
+     "feedback": "A glimpse is a quick, brief look at something."
+    },
+    {
+     "prompt": "24. The word GLORIOUS means most nearly —",
+     "options": [
+      "ordinary",
+      "shameful",
+      "gloomy",
+      "magnificent"
+     ],
+     "correct": "magnificent",
+     "feedback": "Glorious means magnificent and splendid, full of glory."
+    },
+    {
+     "prompt": "25. The word GRACEFUL means most nearly —",
+     "options": [
+      "elegant",
+      "clumsy",
+      "noisy",
+      "rushed"
+     ],
+     "correct": "elegant",
+     "feedback": "Graceful means elegant and smooth in movement, like a dancer."
+    }
+   ]
   }
  ]
 }
