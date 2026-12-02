@@ -3238,6 +3238,179 @@
      "feedback": "To escalate is to increase rapidly."
     }
    ]
+  },
+  {
+   "id": "isee-ma-set-11",
+   "section": "Math Achievement (MA)",
+   "title": "Luke ISEE Lower — Mathematics Achievement — Set 11",
+   "subtitle": "ISEE Lower — mathematics achievement (replacement for Set 9)",
+   "questions": [
+    {
+     "prompt": "1. Which expression means \"6 less than 5 times a number n\"?",
+     "options": [
+      "5n − 6",
+      "6 − 5n",
+      "5(n − 6)",
+      "6n − 5"
+     ],
+     "correct": "5n − 6",
+     "feedback": "\"5 times n\" comes first (5n), and \"6 less than\" that means subtract 6 from it: 5n − 6. The number being subtracted goes second, not first."
+    },
+    {
+     "prompt": "2. Which words match the expression 3n − 9?",
+     "options": [
+      "3 less than 9 times n",
+      "9 less than 3 times n",
+      "9 minus 3, times n",
+      "3 times 9 less than n"
+     ],
+     "correct": "9 less than 3 times n",
+     "feedback": "3n is \"3 times n,\" and subtracting 9 from it is \"9 less than\" that amount: 9 less than 3 times n."
+    },
+    {
+     "prompt": "3. How many inches are in 2.5 feet?",
+     "options": [
+      "25 inches",
+      "24 inches",
+      "30 inches",
+      "36 inches"
+     ],
+     "correct": "30 inches",
+     "feedback": "Each foot is 12 inches: 2.5 × 12 = 30 inches. Do not just move the decimal point — multiply by 12."
+    },
+    {
+     "prompt": "4. A ribbon is 54 inches long. How many feet long is it?",
+     "options": [
+      "4 feet",
+      "6 feet",
+      "5 feet",
+      "4.5 feet"
+     ],
+     "correct": "4.5 feet",
+     "feedback": "Divide by 12 inches per foot: 54 ÷ 12 = 4.5 feet."
+    },
+    {
+     "prompt": "5. Which statement about a parallelogram is FALSE?",
+     "options": [
+      "Opposite sides are the same length",
+      "Opposite sides are parallel",
+      "All four angles are right angles",
+      "Opposite angles are the same size"
+     ],
+     "correct": "All four angles are right angles",
+     "feedback": "A parallelogram's opposite sides are parallel and equal, and its opposite angles are equal — but its angles do not have to be right angles. Right angles belong to rectangles, a special kind of parallelogram."
+    },
+    {
+     "prompt": "6. A parallelogram has sides of 7 cm and 10 cm. What is its perimeter?",
+     "options": [
+      "17 cm",
+      "27 cm",
+      "70 cm",
+      "34 cm"
+     ],
+     "correct": "34 cm",
+     "feedback": "Opposite sides of a parallelogram are equal, so the sides are 7, 10, 7, 10. Perimeter = 7 + 10 + 7 + 10 = 34 cm."
+    },
+    {
+     "prompt": "7. A number line runs from 0 to 48 and is divided into 8 equal spaces. What number is at the 7th mark after 0?",
+     "options": [
+      "36",
+      "42",
+      "40",
+      "44"
+     ],
+     "correct": "42",
+     "feedback": "Each space is 48 ÷ 8 = 6. The 7th mark is 7 × 6 = 42."
+    },
+    {
+     "prompt": "8. What is 6 1/4 − 2 3/4?",
+     "options": [
+      "4 1/2",
+      "3 1/4",
+      "3 1/2",
+      "4 1/4"
+     ],
+     "correct": "3 1/2",
+     "feedback": "Borrow first: 6 1/4 = 5 5/4. Then 5 5/4 − 2 3/4 = 3 2/4 = 3 1/2."
+    },
+    {
+     "prompt": "9. Liam scored 70, 85, and 95 on three tests. What must he score on a fourth test to have an average of 86?",
+     "options": [
+      "94",
+      "90",
+      "86",
+      "98"
+     ],
+     "correct": "94",
+     "feedback": "An average of 86 over 4 tests needs a total of 344. He has 70 + 85 + 95 = 250, so he needs 344 − 250 = 94."
+    },
+    {
+     "prompt": "10. What is 15% of 80?",
+     "options": [
+      "12",
+      "15",
+      "16",
+      "20"
+     ],
+     "correct": "12",
+     "feedback": "10% of 80 is 8 and 5% of 80 is 4, so 15% of 80 is 8 + 4 = 12."
+    },
+    {
+     "prompt": "11. A triangle has a base of 10 cm and a height of 6 cm. What is its area?",
+     "options": [
+      "60 cm²",
+      "30 cm²",
+      "16 cm²",
+      "32 cm²"
+     ],
+     "correct": "30 cm²",
+     "feedback": "Area of a triangle = (base × height) ÷ 2 = (10 × 6) ÷ 2 = 30 cm². Do not forget to halve."
+    },
+    {
+     "prompt": "12. If n = 6, what is the value of 4n + 9?",
+     "options": [
+      "29",
+      "60",
+      "38",
+      "33"
+     ],
+     "correct": "33",
+     "feedback": "4n means 4 × 6 = 24, then 24 + 9 = 33."
+    },
+    {
+     "prompt": "13. What is 48 ÷ (4 × 2) − 3?",
+     "options": [
+      "9",
+      "6",
+      "3",
+      "21"
+     ],
+     "correct": "3",
+     "feedback": "Parentheses first: 4 × 2 = 8. Then 48 ÷ 8 = 6, and 6 − 3 = 3."
+    },
+    {
+     "prompt": "14. What is the next number in the pattern 5, 9, 17, 29, 45, …?",
+     "options": [
+      "61",
+      "63",
+      "65",
+      "69"
+     ],
+     "correct": "65",
+     "feedback": "The gaps grow by 4 each time: +4, +8, +12, +16, so the next gap is +20: 45 + 20 = 65."
+    },
+    {
+     "prompt": "15. How many grams are in 2.5 kilograms?",
+     "options": [
+      "250 grams",
+      "2,500 grams",
+      "25 grams",
+      "25,000 grams"
+     ],
+     "correct": "2,500 grams",
+     "feedback": "Each kilogram is 1,000 grams: 2.5 × 1,000 = 2,500 grams."
+    }
+   ]
   }
  ]
 }
