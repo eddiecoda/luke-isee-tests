@@ -3411,6 +3411,179 @@
      "feedback": "Each kilogram is 1,000 grams: 2.5 × 1,000 = 2,500 grams."
     }
    ]
+  },
+  {
+   "id": "isee-ma-set-12",
+   "section": "Math Achievement (MA)",
+   "title": "Luke ISEE Lower — Mathematics Achievement — Set 12",
+   "subtitle": "ISEE Lower — mathematics achievement (replacement for Set 10)",
+   "questions": [
+    {
+     "prompt": "1. A point starts at (3, 6). It moves 4 units to the right and 2 units down. Where does it end?",
+     "options": [
+      "(7, 4)",
+      "(7, 8)",
+      "(−1, 4)",
+      "(3, 4)"
+     ],
+     "correct": "(7, 4)",
+     "feedback": "Right adds to the first number: 3 + 4 = 7. Down subtracts from the second number: 6 − 2 = 4. The point ends at (7, 4)."
+    },
+    {
+     "prompt": "2. A point starts at (8, 3). It moves 5 units to the left and 4 units up. Where does it end?",
+     "options": [
+      "(13, 7)",
+      "(3, 7)",
+      "(3, −1)",
+      "(8, 7)"
+     ],
+     "correct": "(3, 7)",
+     "feedback": "Left subtracts from the first number: 8 − 5 = 3. Up adds to the second number: 3 + 4 = 7. The point ends at (3, 7)."
+    },
+    {
+     "prompt": "3. How many grams are in 3.5 kilograms?",
+     "options": [
+      "350 grams",
+      "35,000 grams",
+      "3,500 grams",
+      "3,050 grams"
+     ],
+     "correct": "3,500 grams",
+     "feedback": "Each kilogram is 1,000 grams: 3.5 × 1,000 = 3,500 grams. Multiply by 1,000 — count the zeros carefully."
+    },
+    {
+     "prompt": "4. A bag of rice weighs 4,250 grams. How many kilograms is that?",
+     "options": [
+      "42.5 kilograms",
+      "425 kilograms",
+      "4.05 kilograms",
+      "4.25 kilograms"
+     ],
+     "correct": "4.25 kilograms",
+     "feedback": "Divide by 1,000 grams per kilogram: 4,250 ÷ 1,000 = 4.25 kilograms."
+    },
+    {
+     "prompt": "5. An equilateral triangle has one side that is 8 cm long. What is its perimeter?",
+     "options": [
+      "24 cm",
+      "16 cm",
+      "32 cm",
+      "40 cm"
+     ],
+     "correct": "24 cm",
+     "feedback": "Equilateral means all three sides are the same length, so each side is 8 cm: 8 + 8 + 8 = 24 cm."
+    },
+    {
+     "prompt": "6. Each angle of an equilateral triangle measures",
+     "options": [
+      "90°",
+      "60°",
+      "45°",
+      "180°"
+     ],
+     "correct": "60°",
+     "feedback": "The three angles of any triangle add to 180°, and an equilateral triangle's angles are all equal: 180 ÷ 3 = 60° each. 180° is the total, not one angle."
+    },
+    {
+     "prompt": "7. Which expression means “9 less than 4 times a number n”?",
+     "options": [
+      "9 − 4n",
+      "4(n − 9)",
+      "4n − 9",
+      "9n − 4"
+     ],
+     "correct": "4n − 9",
+     "feedback": "“4 times n” comes first (4n), and “9 less than” that means subtract 9 from it: 4n − 9."
+    },
+    {
+     "prompt": "8. A number line goes from 0 to 36 and is divided into 9 equal spaces. What number is at the 5th mark?",
+     "options": [
+      "18",
+      "24",
+      "15",
+      "20"
+     ],
+     "correct": "20",
+     "feedback": "Each space is worth 36 ÷ 9 = 4. The 5th mark is 5 × 4 = 20."
+    },
+    {
+     "prompt": "9. Mia scored 78 and 88 on her first two tests. What must she score on her third test to have an average of exactly 85?",
+     "options": [
+      "89",
+      "85",
+      "92",
+      "84"
+     ],
+     "correct": "89",
+     "feedback": "An average of 85 over 3 tests needs a total of 85 × 3 = 255 points. She has 78 + 88 = 166, so she needs 255 − 166 = 89."
+    },
+    {
+     "prompt": "10. What is 20% of 45?",
+     "options": [
+      "6",
+      "9",
+      "12",
+      "15"
+     ],
+     "correct": "9",
+     "feedback": "10% of 45 is 4.5, so 20% is twice that: 4.5 × 2 = 9."
+    },
+    {
+     "prompt": "11. What is the value of 6 + 3 × (8 − 2)?",
+     "options": [
+      "54",
+      "36",
+      "24",
+      "12"
+     ],
+     "correct": "24",
+     "feedback": "Parentheses first: 8 − 2 = 6. Then multiply: 3 × 6 = 18. Then add: 6 + 18 = 24."
+    },
+    {
+     "prompt": "12. What is the mean (average) of 12, 15, 9, and 16?",
+     "options": [
+      "12",
+      "14",
+      "15",
+      "13"
+     ],
+     "correct": "13",
+     "feedback": "Add them: 12 + 15 + 9 + 16 = 52. Divide by 4 numbers: 52 ÷ 4 = 13."
+    },
+    {
+     "prompt": "13. What is 3/4 of 28?",
+     "options": [
+      "21",
+      "24",
+      "18",
+      "14"
+     ],
+     "correct": "21",
+     "feedback": "One quarter of 28 is 28 ÷ 4 = 7, so three quarters is 3 × 7 = 21."
+    },
+    {
+     "prompt": "14. What is the next number in the pattern 3, 7, 15, 31, 63, …?",
+     "options": [
+      "126",
+      "127",
+      "95",
+      "121"
+     ],
+     "correct": "127",
+     "feedback": "Each number is double the one before, plus 1: 3×2+1=7, 7×2+1=15. So next is 63 × 2 + 1 = 127."
+    },
+    {
+     "prompt": "15. How many inches are in 4.5 feet?",
+     "options": [
+      "45 inches",
+      "48 inches",
+      "54 inches",
+      "60 inches"
+     ],
+     "correct": "54 inches",
+     "feedback": "Each foot is 12 inches: 4.5 × 12 = 54 inches. Multiply by 12 — do not just move the decimal point."
+    }
+   ]
   }
  ]
 }
