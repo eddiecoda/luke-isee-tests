@@ -4334,6 +4334,300 @@
      "feedback": "Revealing who did it solves the mystery."
     }
    ]
+  },
+  {
+   "id": "isee-vr-set-10",
+   "section": "Verbal Reasoning (VR)",
+   "title": "Luke ISEE Lower — Verbal Reasoning — Set 10",
+   "subtitle": "ISEE Lower — synonyms & sentence completion (replacement for Set 9)",
+   "questions": [
+    {
+     "prompt": "1. The word BASIN means most nearly —",
+     "options": [
+      "washbowl",
+      "pitcher",
+      "bathtub",
+      "fountain"
+     ],
+     "correct": "washbowl",
+     "feedback": "A basin is a washbowl — a wide, shallow bowl (often a sink) used for washing. A pitcher only pours water; a bathtub is far bigger than a basin."
+    },
+    {
+     "prompt": "2. The word NOVICE means most nearly —",
+     "options": [
+      "expert",
+      "beginner",
+      "champion",
+      "veteran"
+     ],
+     "correct": "beginner",
+     "feedback": "A novice is someone new at something — a beginner. Experts, champions, and veterans are all experienced, the opposite of a novice."
+    },
+    {
+     "prompt": "3. The word UNKEMPT means most nearly —",
+     "options": [
+      "neat",
+      "wrinkled",
+      "messy",
+      "spotless"
+     ],
+     "correct": "messy",
+     "feedback": "Unkempt means messy and not cared for — the opposite of neat or spotless. Wrinkled can describe one shirt; unkempt describes the whole messy appearance."
+    },
+    {
+     "prompt": "4. The word BRITTLE means most nearly —",
+     "options": [
+      "flexible",
+      "rubbery",
+      "stretchy",
+      "breakable"
+     ],
+     "correct": "breakable",
+     "feedback": "Something brittle is hard but breakable — it snaps instead of bending. Flexible, rubbery, and stretchy things bend, which is the opposite."
+    },
+    {
+     "prompt": "5. The word ORATOR means most nearly —",
+     "options": [
+      "speaker",
+      "writer",
+      "singer",
+      "actor"
+     ],
+     "correct": "speaker",
+     "feedback": "An orator is a speaker — someone who gives speeches. A writer writes and a singer sings; an orator's skill is speaking."
+    },
+    {
+     "prompt": "6. The word POLL means most nearly —",
+     "options": [
+      "census",
+      "survey",
+      "debate",
+      "speech"
+     ],
+     "correct": "survey",
+     "feedback": "A poll is a survey — it asks a sample of people for their opinions. A census is different: it tries to count every single person in a population."
+    },
+    {
+     "prompt": "7. The word INQUIRE means most nearly —",
+     "options": [
+      "answer",
+      "demand",
+      "ask",
+      "announce"
+     ],
+     "correct": "ask",
+     "feedback": "To inquire is to ask for information. Demanding is ordering, not asking, and announcing is telling, not asking."
+    },
+    {
+     "prompt": "8. The word DILIGENT means most nearly —",
+     "options": [
+      "talented",
+      "careless",
+      "impatient",
+      "hardworking"
+     ],
+     "correct": "hardworking",
+     "feedback": "Diligent means hardworking — steady effort over time. Talented means naturally gifted, which is different: a diligent student works hard whether or not the subject comes easily."
+    },
+    {
+     "prompt": "9. The word RIGID means most nearly —",
+     "options": [
+      "stiff",
+      "rough",
+      "fragile",
+      "hollow"
+     ],
+     "correct": "stiff",
+     "feedback": "Rigid means stiff — it does not bend. Fragile means easily broken, which is a different weakness (something can be rigid without being fragile)."
+    },
+    {
+     "prompt": "10. The word WARY means most nearly —",
+     "options": [
+      "worried",
+      "cautious",
+      "curious",
+      "weary"
+     ],
+     "correct": "cautious",
+     "feedback": "Wary means cautious — watchful for danger. Watch the sound-alike trap: weary means tired, which has nothing to do with being wary."
+    },
+    {
+     "prompt": "11. The word HOARD means most nearly —",
+     "options": [
+      "give away",
+      "throw away",
+      "store away",
+      "use up"
+     ],
+     "correct": "store away",
+     "feedback": "To hoard is to collect and store away far more of something than you need. Giving away, throwing away, and using up all get rid of things — the opposite direction."
+    },
+    {
+     "prompt": "12. The word OPPONENT means most nearly —",
+     "options": [
+      "teammate",
+      "coach",
+      "referee",
+      "rival"
+     ],
+     "correct": "rival",
+     "feedback": "Your opponent is the person or team you are competing against — your rival. A teammate plays on your side, and a referee just enforces the rules."
+    },
+    {
+     "prompt": "13. The word TRANQUIL means most nearly —",
+     "options": [
+      "peaceful",
+      "silent",
+      "motionless",
+      "distant"
+     ],
+     "correct": "peaceful",
+     "feedback": "Tranquil means calm and peaceful. A tranquil pond can still have soft sounds and gentle ripples — tranquil is about calm, not total silence or stillness."
+    },
+    {
+     "prompt": "14. Even though Nadia had practiced the piano piece for months, she ———.",
+     "options": [
+      "played it perfectly at the recital",
+      "still made several mistakes during the performance",
+      "memorized every note of it",
+      "performed it without a single error"
+     ],
+     "correct": "still made several mistakes during the performance",
+     "feedback": "EVEN THOUGH is a contrast signal: the second half must go AGAINST what the first half leads you to expect. Months of practice makes you expect a perfect performance — the contrast is that she still made mistakes. The 'sensible' answers are exactly the trap."
+    },
+    {
+     "prompt": "15. Although the instructions seemed simple, the model airplane ———.",
+     "options": [
+      "was finished in under an hour",
+      "came with every part included",
+      "took the whole weekend to put together",
+      "had only twenty pieces"
+     ],
+     "correct": "took the whole weekend to put together",
+     "feedback": "ALTHOUGH sets up a contrast with 'seemed simple': in spite of looking easy, it took the whole weekend. Finishing in under an hour would agree with 'simple,' not contrast with it."
+    },
+    {
+     "prompt": "16. Despite the freezing temperatures, the swimmers ———.",
+     "options": [
+      "stayed inside by the fire",
+      "wore heavy winter coats to the pool",
+      "cancelled their practice for the day",
+      "jumped into the lake for their morning swim"
+     ],
+     "correct": "jumped into the lake for their morning swim",
+     "feedback": "DESPITE means the action goes ahead anyway, against the obstacle. Freezing weather makes staying inside the sensible choice — the contrast is that they jumped in and swam regardless."
+    },
+    {
+     "prompt": "17. The puppy looked fierce, but it was actually ——— and loved to cuddle with the children.",
+     "options": [
+      "gentle",
+      "loud",
+      "hungry",
+      "young"
+     ],
+     "correct": "gentle",
+     "feedback": "BUT contrasts with 'looked fierce': despite its appearance, the puppy was gentle — which is why it loved to cuddle."
+    },
+    {
+     "prompt": "18. Every afternoon that spring, the street musician set up on the same corner, and by the end of each day a crowd had gathered to listen. When he opened his instrument case on the first day of summer, the shopkeeper across the street ———.",
+     "options": [
+      "wondered who the musician was",
+      "expected a crowd to gather by the end of the day",
+      "asked him to play somewhere else",
+      "closed his shop early to avoid the noise"
+     ],
+     "correct": "expected a crowd to gather by the end of the day",
+     "feedback": "The sentence builds a pattern that repeated every day all spring — the blank asks what that pattern lets the shopkeeper do: predict the same thing will happen again."
+    },
+    {
+     "prompt": "19. The lighthouse keeper had recorded the weather in his logbook every night for forty years. When dark clouds rolled in from the sea that evening, he ———.",
+     "options": [
+      "decided to stop keeping the logbook",
+      "wondered what the clouds were called",
+      "wrote down his prediction that a storm was coming",
+      "went to sleep without looking outside"
+     ],
+     "correct": "wrote down his prediction that a storm was coming",
+     "feedback": "Forty years of nightly records is forty years of pattern-watching — the blank asks what all that experience lets him do: predict the storm from the signs."
+    },
+    {
+     "prompt": "20. Because the river had flooded the road, the delivery trucks ———.",
+     "options": [
+      "arrived ahead of schedule",
+      "took a shorter route than usual",
+      "delivered twice as many packages",
+      "had to wait until the water went down"
+     ],
+     "correct": "had to wait until the water went down",
+     "feedback": "BECAUSE gives the cause — a flooded road — so the effect must follow from it: the trucks could not get through and had to wait."
+    },
+    {
+     "prompt": "21. The scientist was meticulous, checking every measurement three times before writing it down, so none of her results contained ———.",
+     "options": [
+      "errors",
+      "numbers",
+      "pages",
+      "colors"
+     ],
+     "correct": "errors",
+     "feedback": "Meticulous means extremely careful, and the sentence defines it by her behavior — checking three times. The result of all that care: no errors."
+    },
+    {
+     "prompt": "22. The fog was so thick that the driver slowed ——— and turned on the headlights.",
+     "options": [
+      "recklessly",
+      "cautiously",
+      "barely",
+      "seldom"
+     ],
+     "correct": "cautiously",
+     "feedback": "Thick fog is dangerous, so the driver slowed cautiously — the careful response. Recklessly is the opposite of what fog calls for."
+    },
+    {
+     "prompt": "23. Unlike his brother, who saved every penny, Tomas was generous to a fault, always ———.",
+     "options": [
+      "counting his money twice before spending it",
+      "keeping his wallet locked in a drawer",
+      "giving his things away to anyone who asked",
+      "asking his friends for loans"
+     ],
+     "correct": "giving his things away to anyone who asked",
+     "feedback": "UNLIKE sets up a contrast with the brother who saved everything, and 'generous to a fault' is then defined by the blank: giving his things away to anyone who asked."
+    },
+    {
+     "prompt": "24. Since the library was closing early for repairs, Elena ——— all the books she needed before noon.",
+     "options": [
+      "returned",
+      "donated",
+      "counted",
+      "checked out"
+     ],
+     "correct": "checked out",
+     "feedback": "Closing early is the cause: she had to get her books before the doors shut, so she checked them out before noon."
+    },
+    {
+     "prompt": "25. After hiking all day without a single break, the scouts were ——— and fell asleep the moment they reached camp.",
+     "options": [
+      "exhausted",
+      "restless",
+      "energetic",
+      "curious"
+     ],
+     "correct": "exhausted",
+     "feedback": "A full day of hiking with no breaks, then falling asleep instantly — the scouts were exhausted."
+    },
+    {
+     "prompt": "26. The recipe called for the sauce to simmer ——— for two hours so that the flavors would blend.",
+     "options": [
+      "rapidly",
+      "gently",
+      "loudly",
+      "barely"
+     ],
+     "correct": "gently",
+     "feedback": "To simmer is to cook gently, just below a boil — rapidly is the trap, since a rapid boil is the opposite of a simmer."
+    }
+   ]
   }
  ]
 }
