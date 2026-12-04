@@ -4628,6 +4628,962 @@
      "feedback": "To simmer is to cook gently, just below a boil — rapidly is the trap, since a rapid boil is the opposite of a simmer."
     }
    ]
+  },
+  {
+   "id": "isee-qr-set-8",
+   "section": "Quantitative Reasoning (QR)",
+   "title": "Luke ISEE Lower — Quantitative Reasoning — Set 8",
+   "subtitle": "ISEE Lower — quantitative reasoning (extra stock)",
+   "questions": [
+    {
+     "prompt": "1. Two sides of a triangle measure 9 cm and 4 cm. Which of the following CANNOT be the length of the third side?",
+     "options": [
+      "13 cm",
+      "6 cm",
+      "8 cm",
+      "11 cm"
+     ],
+     "correct": "13 cm",
+     "feedback": "The third side must be SHORTER than 9 + 4 = 13 cm (and longer than 9 − 4 = 5 cm). 6, 8, and 11 all fit between 5 and 13 — but 13 is not less than 13, so it CANNOT be the third side. Watch for CANNOT: three answers CAN work, and only one cannot."
+    },
+    {
+     "prompt": "2. The shaded region is drawn on a grid. Each small square has an area of 1 square unit. What is the area of the shaded region? <svg viewBox=\"0 0 224 158\" width=\"224\" height=\"158\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"2\" y1=\"2\" x2=\"2\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"24\" y1=\"2\" x2=\"24\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"46\" y1=\"2\" x2=\"46\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"68\" y1=\"2\" x2=\"68\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"90\" y1=\"2\" x2=\"90\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"112\" y1=\"2\" x2=\"112\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"134\" y1=\"2\" x2=\"134\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"156\" y1=\"2\" x2=\"156\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"178\" y1=\"2\" x2=\"178\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"200\" y1=\"2\" x2=\"200\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"222\" y1=\"2\" x2=\"222\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"2\" y1=\"2\" x2=\"222\" y2=\"2\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"2\" y1=\"24\" x2=\"222\" y2=\"24\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"2\" y1=\"46\" x2=\"222\" y2=\"46\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"2\" y1=\"68\" x2=\"222\" y2=\"68\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"2\" y1=\"90\" x2=\"222\" y2=\"90\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"2\" y1=\"112\" x2=\"222\" y2=\"112\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"2\" y1=\"134\" x2=\"222\" y2=\"134\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"2\" y1=\"156\" x2=\"222\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"24\" y=\"24\" width=\"132\" height=\"66\" fill=\"#7fb3d5\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"24,90 112,90 24,156\" fill=\"#7fb3d5\" stroke=\"#333\" stroke-width=\"1.5\"/></svg>",
+     "options": [
+      "30 square units",
+      "24 square units",
+      "18 square units",
+      "21 square units"
+     ],
+     "correct": "24 square units",
+     "feedback": "Split the region into two parts. The rectangle is 6 × 3 = 18 square units. The triangle has base 4 and height 3, so its area is (4 × 3) ÷ 2 = 6 — a triangle is only HALF of its bounding box. Total: 18 + 6 = 24. (30 counts the triangle as a full 4 × 3 rectangle.)"
+    },
+    {
+     "prompt": "3. A baker made 48 muffins. He sold 5/8 of them in the morning. How many muffins were LEFT?",
+     "options": [
+      "30",
+      "24",
+      "18",
+      "40"
+     ],
+     "correct": "18",
+     "feedback": "5/8 of 48 is 30 — but that is how many were SOLD. The question asks how many were LEFT: 48 − 30 = 18. Always check whether the question wants the part used or the part left over."
+    },
+    {
+     "prompt": "4. Each box can hold 7 jars. How many boxes are needed to pack 58 jars?",
+     "options": [
+      "8 boxes",
+      "7 boxes",
+      "10 boxes",
+      "9 boxes"
+     ],
+     "correct": "9 boxes",
+     "feedback": "58 ÷ 7 = 8 with 2 jars left over. Those 2 jars still need a box, so round UP: 8 + 1 = 9 boxes. When anything is left over and every item must fit, the answer rounds up."
+    },
+    {
+     "prompt": "5. A rule changes each Input into an Output: Input 2 → Output 9, Input 4 → Output 15, Input 6 → Output 21, Input 9 → Output 30. Which rule fits ALL of the pairs?",
+     "options": [
+      "Multiply by 3 and add 3",
+      "Add 7",
+      "Multiply by 4 and subtract 1",
+      "Multiply by 2 and add 5"
+     ],
+     "correct": "Multiply by 3 and add 3",
+     "feedback": "Test the rule on EVERY pair, not just the first. Multiply by 3 and add 3: 2→9, 4→15, 6→21, 9→30 — all four work. 'Add 7' and 'multiply by 2 and add 5' both fit the first pair but fail on the second, which is exactly the trap."
+    },
+    {
+     "prompt": "6. A number is multiplied by 3, and then 5 is subtracted. The result is 25. What is the number?",
+     "options": [
+      "30",
+      "10",
+      "20",
+      "80"
+     ],
+     "correct": "10",
+     "feedback": "Work backwards and undo EVERY step in reverse: undo the subtraction first (25 + 5 = 30), then undo the multiplication (30 ÷ 3 = 10). Check: 10 × 3 − 5 = 25. Stopping at 30 means you only undid one step."
+    },
+    {
+     "prompt": "7. Bag A holds 10 slips, and 5 of them are gold. Bag B holds 18 slips, and 6 of them are gold. From which bag are you MORE likely to draw a gold slip?",
+     "options": [
+      "Bag B",
+      "They are exactly the same",
+      "Bag A",
+      "It cannot be told from the information"
+     ],
+     "correct": "Bag A",
+     "feedback": "Compare the SHARES, not the raw counts. Bag A: 5/10 = 1/2 of the slips are gold. Bag B: 6/18 = 1/3. Bag B has more gold slips (6 vs 5) but also many more slips in all, so its share is smaller. 1/2 > 1/3, so Bag A is the better draw."
+    },
+    {
+     "prompt": "8. A crate is 12 inches long, 8 inches wide, and 6 inches high. It is packed with small cube boxes that are 2 inches on each side. How many small boxes fit in the crate?",
+     "options": [
+      "576",
+      "36",
+      "24",
+      "72"
+     ],
+     "correct": "72",
+     "feedback": "Count how many cubes fit along each edge: 12 ÷ 2 = 6 along the length, 8 ÷ 2 = 4 along the width, 6 ÷ 2 = 3 along the height. Then multiply: 6 × 4 × 3 = 72. (576 is just the crate's volume in cubic inches — it never divides by the size of each small cube.)"
+    },
+    {
+     "prompt": "9. Two squares, each with sides of 6 inches, are joined along one full side to make the figure shown. What is the perimeter of the new figure? <svg viewBox=\"0 0 218 118\" width=\"218\" height=\"118\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"6\" width=\"168\" height=\"84\" fill=\"#7fb3d5\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"114\" y1=\"6\" x2=\"114\" y2=\"90\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"14\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#222\">6</text><text x=\"72\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#222\">6</text></svg>",
+     "options": [
+      "36 inches",
+      "48 inches",
+      "30 inches",
+      "72 inches"
+     ],
+     "correct": "36 inches",
+     "feedback": "The joined figure is 12 inches long and 6 inches wide, so its perimeter is 12 + 6 + 12 + 6 = 36 inches. The side where the squares touch is INSIDE the figure and is not counted. (48 adds both squares' perimeters and counts the hidden middle side twice.)"
+    },
+    {
+     "prompt": "10. Points A, B, C, and D are marked on the grid. Which two points are FARTHEST apart? <svg viewBox=\"0 0 212 178\" width=\"212\" height=\"178\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"6\" x2=\"30\" y2=\"150\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"54\" y1=\"6\" x2=\"54\" y2=\"150\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"78\" y1=\"6\" x2=\"78\" y2=\"150\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"102\" y1=\"6\" x2=\"102\" y2=\"150\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"126\" y1=\"6\" x2=\"126\" y2=\"150\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"150\" y1=\"6\" x2=\"150\" y2=\"150\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"174\" y1=\"6\" x2=\"174\" y2=\"150\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"198\" y1=\"6\" x2=\"198\" y2=\"150\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"6\" x2=\"198\" y2=\"6\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"198\" y2=\"30\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"54\" x2=\"198\" y2=\"54\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"78\" x2=\"198\" y2=\"78\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"102\" x2=\"198\" y2=\"102\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"126\" x2=\"198\" y2=\"126\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"150\" x2=\"198\" y2=\"150\" stroke=\"#ddd\" stroke-width=\"1\"/><circle cx=\"54\" cy=\"126\" r=\"4\" fill=\"#333\"/><text x=\"62\" y=\"120\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#222\">A</text><circle cx=\"150\" cy=\"102\" r=\"4\" fill=\"#333\"/><text x=\"158\" y=\"96\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#222\">B</text><circle cx=\"78\" cy=\"30\" r=\"4\" fill=\"#333\"/><text x=\"86\" y=\"24\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#222\">C</text><circle cx=\"174\" cy=\"30\" r=\"4\" fill=\"#333\"/><text x=\"182\" y=\"24\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#222\">D</text></svg>",
+     "options": [
+      "A and B",
+      "A and D",
+      "C and D",
+      "B and C"
+     ],
+     "correct": "A and D",
+     "feedback": "A and D are far apart in BOTH directions — 5 units across and 4 units up — which makes their straight-line distance the longest of any pair. C and D sit on the same row only 4 units apart, and B and C are closer still."
+    },
+    {
+     "prompt": "11. Which statement about a rectangle is NOT true?",
+     "options": [
+      "It has 4 sides",
+      "Its opposite sides are equal in length",
+      "All four of its sides are equal in length",
+      "All four of its angles are right angles"
+     ],
+     "correct": "All four of its sides are equal in length",
+     "feedback": "A rectangle's OPPOSITE sides are equal, but all four sides do not have to be equal — that describes a square. The other three statements are always true of a rectangle. On NOT questions, three answers are true and only one is not."
+    },
+    {
+     "prompt": "12. A jacket costs $40. It is on sale for 25% off. What is the sale price?",
+     "options": [
+      "$10",
+      "$35",
+      "$15",
+      "$30"
+     ],
+     "correct": "$30",
+     "feedback": "25% of $40 is $10 — but that is the amount taken OFF. The sale price is $40 − $10 = $30."
+    },
+    {
+     "prompt": "13. Which number has a 7 in the ten-thousands place?",
+     "options": [
+      "472,316",
+      "247,316",
+      "316,472",
+      "731,642"
+     ],
+     "correct": "472,316",
+     "feedback": "In 472,316 the digits are 4 hundred-thousands, 7 ten-thousands, 2 thousands. In the other numbers the 7 sits in the thousands, tens, or hundred-thousands place instead."
+    },
+    {
+     "prompt": "14. Which division gives a remainder of 2?",
+     "options": [
+      "40 ÷ 6",
+      "47 ÷ 9",
+      "53 ÷ 8",
+      "29 ÷ 4"
+     ],
+     "correct": "47 ÷ 9",
+     "feedback": "47 ÷ 9 = 5 with 2 left over (5 × 9 = 45, and 47 − 45 = 2). The others leave remainders of 4, 5, and 1."
+    },
+    {
+     "prompt": "15. Sara bought 4 packs of stickers with 9 stickers in each pack. She gave 7 stickers to her friend. How many stickers does Sara have left?",
+     "options": [
+      "36",
+      "43",
+      "29",
+      "20"
+     ],
+     "correct": "29",
+     "feedback": "First find the total: 4 × 9 = 36 stickers. Then subtract the ones she gave away: 36 − 7 = 29."
+    },
+    {
+     "prompt": "16. Which fraction is between 1/3 and 1/2?",
+     "options": [
+      "1/4",
+      "3/4",
+      "1/6",
+      "2/5"
+     ],
+     "correct": "2/5",
+     "feedback": "2/5 = 0.4, which sits between 1/3 (about 0.33) and 1/2 (0.5). 1/4 and 1/6 are both smaller than 1/3, and 3/4 is larger than 1/2."
+    }
+   ]
+  },
+  {
+   "id": "isee-qr-set-9",
+   "section": "Quantitative Reasoning (QR)",
+   "title": "Luke ISEE Lower — Quantitative Reasoning — Set 9",
+   "subtitle": "ISEE Lower — quantitative reasoning (extra stock)",
+   "questions": [
+    {
+     "prompt": "1. Two sides of a triangle measure 7 cm and 11 cm. Which of the following CANNOT be the length of the third side?",
+     "options": [
+      "18 cm",
+      "5 cm",
+      "12 cm",
+      "17 cm"
+     ],
+     "correct": "18 cm",
+     "feedback": "The third side must be SHORTER than 7 + 11 = 18 cm (and longer than 11 − 7 = 4 cm). 5, 12, and 17 all fit — but 18 is not less than 18, so it CANNOT be the third side."
+    },
+    {
+     "prompt": "2. The figure shows the front of a barn. It is made of a rectangle 8 units wide and 4 units tall, with a triangular roof on top. The roof has a base of 8 units and a height of 3 units. What is the total area of the front of the barn? <svg viewBox=\"0 0 204 158\" width=\"204\" height=\"158\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"18,66 146,66 82,18\" fill=\"#7fb3d5\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"18\" y=\"66\" width=\"128\" height=\"64\" fill=\"#7fb3d5\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"82\" y1=\"18\" x2=\"82\" y2=\"66\" stroke=\"#333\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"88\" y=\"38\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#222\">3</text><text x=\"4\" y=\"102\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#222\">4</text><text x=\"82\" y=\"148\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#222\">8</text></svg>",
+     "options": [
+      "56 square units",
+      "44 square units",
+      "32 square units",
+      "40 square units"
+     ],
+     "correct": "44 square units",
+     "feedback": "Add the two parts. Rectangle: 8 × 4 = 32. Roof: a triangle is half of its bounding box, so (8 × 3) ÷ 2 = 12. Total: 32 + 12 = 44 square units. (56 counts the roof as a full 8 × 3 rectangle.)"
+    },
+    {
+     "prompt": "3. A tank held 60 liters of water. In the morning, 3/4 of the water was used to fill bottles. How many liters of water were LEFT in the tank?",
+     "options": [
+      "45 liters",
+      "20 liters",
+      "15 liters",
+      "30 liters"
+     ],
+     "correct": "15 liters",
+     "feedback": "3/4 of 60 is 45 — but that is how much was USED. The question asks how much was LEFT: 60 − 45 = 15 liters. Always check whether the question wants the part used or the part left over."
+    },
+    {
+     "prompt": "4. Each shelf can hold 9 books. How many shelves are needed to hold 100 books?",
+     "options": [
+      "11 shelves",
+      "10 shelves",
+      "13 shelves",
+      "12 shelves"
+     ],
+     "correct": "12 shelves",
+     "feedback": "100 ÷ 9 = 11 with 1 book left over. That last book still needs a shelf, so round UP: 11 + 1 = 12 shelves."
+    },
+    {
+     "prompt": "5. A rule changes each Input into an Output: Input 3 → Output 8, Input 5 → Output 14, Input 7 → Output 20, Input 10 → Output 29. Which rule fits ALL of the pairs?",
+     "options": [
+      "Multiply by 3 and subtract 1",
+      "Add 5",
+      "Multiply by 2 and add 2",
+      "Multiply by 3 and add 1"
+     ],
+     "correct": "Multiply by 3 and subtract 1",
+     "feedback": "Test the rule on EVERY pair. Multiply by 3 and subtract 1: 3→8, 5→14, 7→20, 10→29 — all four work. 'Add 5' and 'multiply by 2 and add 2' fit the first pair only and fail on the second."
+    },
+    {
+     "prompt": "6. A number is divided by 4, and then 7 is added. The result is 15. What is the number?",
+     "options": [
+      "8",
+      "32",
+      "88",
+      "53"
+     ],
+     "correct": "32",
+     "feedback": "Work backwards and undo EVERY step in reverse: undo the addition first (15 − 7 = 8), then undo the division (8 × 4 = 32). Check: 32 ÷ 4 + 7 = 15. Stopping at 8 means you only undid one step."
+    },
+    {
+     "prompt": "7. Team A won 6 of its 8 games. Team B won 8 of its 12 games. Which team won a GREATER fraction of its games?",
+     "options": [
+      "Team B",
+      "They won the same fraction of their games",
+      "Team A",
+      "It cannot be told from the information"
+     ],
+     "correct": "Team A",
+     "feedback": "Compare the fractions, not the raw win counts. Team A: 6/8 = 3/4 of its games. Team B: 8/12 = 2/3. Team B won more games in all (8 vs 6), but it also played more games — and 3/4 is greater than 2/3, so Team A won the greater fraction."
+    },
+    {
+     "prompt": "8. A storage box is 10 cm long, 10 cm wide, and 5 cm high. It is packed with cubes that are 5 cm on each side. How many cubes fit in the box?",
+     "options": [
+      "8",
+      "20",
+      "500",
+      "4"
+     ],
+     "correct": "4",
+     "feedback": "Count how many cubes fit along each edge: 10 ÷ 5 = 2 along the length, 10 ÷ 5 = 2 along the width, 5 ÷ 5 = 1 along the height. Multiply: 2 × 2 × 1 = 4 cubes. (500 is just the box's volume — it never divides by the size of each cube.)"
+    },
+    {
+     "prompt": "9. Three squares, each with sides of 4 cm, are joined in a row along full sides, as shown. What is the perimeter of the whole figure? <svg viewBox=\"0 0 218 90\" width=\"218\" height=\"90\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"6\" width=\"168\" height=\"56\" fill=\"#7fb3d5\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"86\" y1=\"6\" x2=\"86\" y2=\"62\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"142\" y1=\"6\" x2=\"142\" y2=\"62\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"14\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#222\">4</text><text x=\"114\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#222\">4</text></svg>",
+     "options": [
+      "32 cm",
+      "48 cm",
+      "40 cm",
+      "16 cm"
+     ],
+     "correct": "32 cm",
+     "feedback": "The joined figure is 12 cm long and 4 cm wide, so its perimeter is 12 + 4 + 12 + 4 = 32 cm. The sides where the squares touch are inside the figure and are not counted. (48 adds all three squares' perimeters, counting the hidden sides.)"
+    },
+    {
+     "prompt": "10. Points P, Q, R, and S are marked on the grid. Which two points are FARTHEST apart? <svg viewBox=\"0 0 236 202\" width=\"236\" height=\"202\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"6\" x2=\"30\" y2=\"174\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"54\" y1=\"6\" x2=\"54\" y2=\"174\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"78\" y1=\"6\" x2=\"78\" y2=\"174\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"102\" y1=\"6\" x2=\"102\" y2=\"174\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"126\" y1=\"6\" x2=\"126\" y2=\"174\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"150\" y1=\"6\" x2=\"150\" y2=\"174\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"174\" y1=\"6\" x2=\"174\" y2=\"174\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"198\" y1=\"6\" x2=\"198\" y2=\"174\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"222\" y1=\"6\" x2=\"222\" y2=\"174\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"6\" x2=\"222\" y2=\"6\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"222\" y2=\"30\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"54\" x2=\"222\" y2=\"54\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"78\" x2=\"222\" y2=\"78\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"102\" x2=\"222\" y2=\"102\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"126\" x2=\"222\" y2=\"126\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"150\" x2=\"222\" y2=\"150\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"30\" y1=\"174\" x2=\"222\" y2=\"174\" stroke=\"#ddd\" stroke-width=\"1\"/><circle cx=\"78\" cy=\"126\" r=\"4\" fill=\"#333\"/><text x=\"86\" y=\"120\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#222\">P</text><circle cx=\"174\" cy=\"102\" r=\"4\" fill=\"#333\"/><text x=\"182\" y=\"96\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#222\">Q</text><circle cx=\"102\" cy=\"30\" r=\"4\" fill=\"#333\"/><text x=\"110\" y=\"24\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#222\">R</text><circle cx=\"198\" cy=\"30\" r=\"4\" fill=\"#333\"/><text x=\"206\" y=\"24\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#222\">S</text></svg>",
+     "options": [
+      "P and Q",
+      "P and S",
+      "R and S",
+      "Q and R"
+     ],
+     "correct": "P and S",
+     "feedback": "P and S are far apart in BOTH directions — 5 units across and 4 units up — making their straight-line distance the longest of any pair. R and S are on the same row, only 4 units apart."
+    },
+    {
+     "prompt": "11. Which of the following is NOT equal to 24?",
+     "options": [
+      "4 × 6",
+      "48 ÷ 2",
+      "3 × 9",
+      "12 + 12"
+     ],
+     "correct": "3 × 9",
+     "feedback": "Check each one: 4 × 6 = 24, 48 ÷ 2 = 24, and 12 + 12 = 24 — but 3 × 9 = 27, which is NOT equal to 24. On NOT questions, work through every choice; three will fit and only one will not."
+    },
+    {
+     "prompt": "12. Which number is the smallest?",
+     "options": [
+      "0.7",
+      "0.707",
+      "0.77",
+      "0.077"
+     ],
+     "correct": "0.077",
+     "feedback": "Line the numbers up by place value: 0.077, 0.7, 0.707, 0.77. 0.077 has 0 in the tenths place, so it is the smallest — a longer decimal is not always a bigger number."
+    },
+    {
+     "prompt": "13. What is 20% of 45?",
+     "options": [
+      "9",
+      "20",
+      "25",
+      "12"
+     ],
+     "correct": "9",
+     "feedback": "10% of 45 is 4.5, so 20% is 2 × 4.5 = 9."
+    },
+    {
+     "prompt": "14. What is the next number in the pattern 3, 6, 12, 24, …?",
+     "options": [
+      "36",
+      "48",
+      "30",
+      "96"
+     ],
+     "correct": "48",
+     "feedback": "Each number is double the one before: 3, 6, 12, 24, so the next is 24 × 2 = 48."
+    },
+    {
+     "prompt": "15. Tom had $26. He bought a game for $14 and a book for $7. How much money does Tom have left?",
+     "options": [
+      "$12",
+      "$19",
+      "$5",
+      "$21"
+     ],
+     "correct": "$5",
+     "feedback": "Add the two purchases first: $14 + $7 = $21 spent. Then subtract from what he had: $26 − $21 = $5 left. ($12 and $19 each subtract only one of the two purchases.)"
+    },
+    {
+     "prompt": "16. There are 28 students in a class, and 3/7 of them ride the bus. How many students ride the bus?",
+     "options": [
+      "16",
+      "4",
+      "21",
+      "12"
+     ],
+     "correct": "12",
+     "feedback": "First find one seventh: 28 ÷ 7 = 4 students. Then take three sevenths: 3 × 4 = 12 students. (4 is only one seventh.)"
+    }
+   ]
+  },
+  {
+   "id": "isee-vr-set-11",
+   "section": "Verbal Reasoning (VR)",
+   "title": "Luke ISEE Lower — Verbal Reasoning — Set 11",
+   "subtitle": "ISEE Lower — synonyms & sentence completion (extra stock)",
+   "questions": [
+    {
+     "prompt": "1. The word MUTTER means most nearly —",
+     "options": [
+      "mumble",
+      "yell",
+      "declare",
+      "recite"
+     ],
+     "correct": "mumble",
+     "feedback": "To mutter is to mumble — to speak in a low, grumbling voice that is hard to hear. Yelling and declaring are loud and clear, the opposite of muttering."
+    },
+    {
+     "prompt": "2. The word HUMBLE means most nearly —",
+     "options": [
+      "proud",
+      "modest",
+      "wealthy",
+      "famous"
+     ],
+     "correct": "modest",
+     "feedback": "A humble person is modest — they do not brag about themselves. Proud is the opposite, and being wealthy or famous says nothing about how a person acts."
+    },
+    {
+     "prompt": "3. The word PLUNGE means most nearly —",
+     "options": [
+      "float",
+      "climb",
+      "dive",
+      "drift"
+     ],
+     "correct": "dive",
+     "feedback": "To plunge is to dive — to drop suddenly and steeply, like a diver plunging into a pool. Floating and drifting are slow and gentle, the opposite of a plunge."
+    },
+    {
+     "prompt": "4. The word GAZE means most nearly —",
+     "options": [
+      "glance",
+      "blink",
+      "wink",
+      "stare"
+     ],
+     "correct": "stare",
+     "feedback": "To gaze is to stare — to look steadily at something for a long time. A glance is only a quick look, and blinking and winking are brief movements of the eyelids."
+    },
+    {
+     "prompt": "5. The word DRENCH means most nearly —",
+     "options": [
+      "soak",
+      "dry",
+      "rinse",
+      "sprinkle"
+     ],
+     "correct": "soak",
+     "feedback": "To drench is to soak — to make something completely wet. A sprinkle wets only a little, and a rinse is a quick wash; a drenching leaves something soaked through."
+    },
+    {
+     "prompt": "6. The word SNATCH means most nearly —",
+     "options": [
+      "drop",
+      "grab",
+      "offer",
+      "return"
+     ],
+     "correct": "grab",
+     "feedback": "To snatch is to grab something suddenly and quickly, often roughly. Dropping, offering, and returning all involve letting go of something instead."
+    },
+    {
+     "prompt": "7. The word HINDER means most nearly —",
+     "options": [
+      "assist",
+      "protect",
+      "block",
+      "follow"
+     ],
+     "correct": "block",
+     "feedback": "To hinder is to block or hold back someone's progress — heavy snow hinders travel. Assisting is the opposite: helping someone move forward."
+    },
+    {
+     "prompt": "8. The word POSTPONE means most nearly —",
+     "options": [
+      "cancel",
+      "schedule",
+      "announce",
+      "delay"
+     ],
+     "correct": "delay",
+     "feedback": "To postpone is to delay — to move something to a later time. A postponed game will still be played; a cancelled game will not be played at all."
+    },
+    {
+     "prompt": "9. The word GIGGLE means most nearly —",
+     "options": [
+      "laugh",
+      "smile",
+      "yawn",
+      "sigh"
+     ],
+     "correct": "laugh",
+     "feedback": "To giggle is to laugh in a light, silly way. Smiling makes no sound at all — a giggle is a laugh you can hear."
+    },
+    {
+     "prompt": "10. The word WEEP means most nearly —",
+     "options": [
+      "laugh",
+      "cry",
+      "sleep",
+      "whisper"
+     ],
+     "correct": "cry",
+     "feedback": "To weep is to cry, usually with tears flowing. It is a stronger word than just feeling sad — weeping means the tears actually come."
+    },
+    {
+     "prompt": "11. The word DOUBT means most nearly —",
+     "options": [
+      "certainty",
+      "proof",
+      "uncertainty",
+      "knowledge"
+     ],
+     "correct": "uncertainty",
+     "feedback": "Doubt is uncertainty — not being sure whether something is true. Certainty is the exact opposite: being completely sure."
+    },
+    {
+     "prompt": "12. The word GREEDY means most nearly —",
+     "options": [
+      "generous",
+      "hungry",
+      "poor",
+      "selfish"
+     ],
+     "correct": "selfish",
+     "feedback": "A greedy person is selfish — always wanting more than their fair share, of food, money, or anything else. A generous person is the opposite: happy to share."
+    },
+    {
+     "prompt": "13. The word FIERCE means most nearly —",
+     "options": [
+      "ferocious",
+      "gentle",
+      "tame",
+      "sleepy"
+     ],
+     "correct": "ferocious",
+     "feedback": "Fierce means ferocious — wild, strong, and intense, like a fierce storm or a fierce guard dog. Gentle and tame are the opposite."
+    },
+    {
+     "prompt": "14. Even though the trail was steep and rocky, the hikers ———.",
+     "options": [
+      "turned back before reaching the top",
+      "climbed all the way to the summit",
+      "stopped at the bottom and waited for a ride",
+      "took a bus back to town"
+     ],
+     "correct": "climbed all the way to the summit",
+     "feedback": "EVEN THOUGH is a contrast signal: the second half must go AGAINST what the first half suggests. A steep, rocky trail makes you expect the hikers to give up — the contrast is that they climbed all the way to the top."
+    },
+    {
+     "prompt": "15. Although it was only October, snow ———.",
+     "options": [
+      "was still two months away",
+      "skipped the town entirely that year",
+      "began to fall during breakfast",
+      "arrived right on schedule in January"
+     ],
+     "correct": "began to fall during breakfast",
+     "feedback": "ALTHOUGH sets up a contrast with 'only October': snow is not expected that early, so the contrasting answer is that it began to fall anyway. Answers that keep the snow in December or January agree with the expectation instead of contrasting with it."
+    },
+    {
+     "prompt": "16. Despite having only three healthy players, the soccer team ———.",
+     "options": [
+      "lost every game that season",
+      "asked to cancel the match",
+      "sat out the tournament",
+      "won the championship game"
+     ],
+     "correct": "won the championship game",
+     "feedback": "DESPITE means the result goes against the obstacle. With only three healthy players, losing or cancelling would be the sensible expectation — the contrast is that they won the championship anyway."
+    },
+    {
+     "prompt": "17. Every Friday, the bakery gave its day-old loaves to the food bank, and every Friday a line of people had formed before the doors opened. On the last Friday of the month, the manager ———.",
+     "options": [
+      "expected a line to be waiting when she arrived",
+      "wondered whether anyone would come",
+      "decided to stop donating bread",
+      "closed the bakery for the day"
+     ],
+     "correct": "expected a line to be waiting when she arrived",
+     "feedback": "The sentence builds a pattern that repeated every single Friday — the blank asks what that pattern lets the manager do: predict that the same thing will happen again."
+    },
+    {
+     "prompt": "18. Because the old bridge was the only way across the river, the whole town ——— when it closed for repairs.",
+     "options": [
+      "held a festival on the bridge",
+      "was cut off from the highway",
+      "built a second bridge in one day",
+      "forgot about the bridge entirely"
+     ],
+     "correct": "was cut off from the highway",
+     "feedback": "BECAUSE gives the cause — the bridge was the ONLY way across — so the effect must follow from it: with the bridge closed, the town was cut off from the highway."
+    },
+    {
+     "prompt": "19. Marco was famished after the long hike, so he ——— as soon as he got home.",
+     "options": [
+      "took a long nap on the couch",
+      "drank one glass of water",
+      "ate two sandwiches",
+      "sat down to rest his feet"
+     ],
+     "correct": "ate two sandwiches",
+     "feedback": "Famished means extremely hungry — and the hike explains why. The answer that follows from being famished is eating; water is the trap for thirst, and resting fits tired feet, not hunger."
+    },
+    {
+     "prompt": "20. The letter was written so ——— that nobody could read a single word of it.",
+     "options": [
+      "neatly",
+      "carefully",
+      "clearly",
+      "messily"
+     ],
+     "correct": "messily",
+     "feedback": "The result — nobody could read a word — tells you how the letter must have been written: messily. Neat, careful, clear writing would be easy to read, the opposite of the result given."
+    },
+    {
+     "prompt": "21. Since the concert tickets were sold out, Maya ———.",
+     "options": [
+      "watched the concert from home on television",
+      "bought front-row seats at the door",
+      "arrived early to get the best seats",
+      "invited six friends to join her"
+     ],
+     "correct": "watched the concert from home on television",
+     "feedback": "SINCE gives the cause: no tickets were left. Every other answer needs a ticket Maya could not get — the only choice that works without one is watching from home."
+    },
+    {
+     "prompt": "22. Unlike the desert, which can go for years without rain, the rainforest ———.",
+     "options": [
+      "is dry for most of the year",
+      "receives rain almost every day",
+      "has almost no plants or animals",
+      "gets colder every winter"
+     ],
+     "correct": "receives rain almost every day",
+     "feedback": "UNLIKE sets up a contrast with the desert's years without rain: the rainforest is the opposite, receiving rain almost every day — which is why it is so full of plants and animals."
+    },
+    {
+     "prompt": "23. Before the guests arrived, Priya hurried to ——— dinner so that it would be ready when they came.",
+     "options": [
+      "wash the dishes from dinner",
+      "put away the leftovers",
+      "finish cooking",
+      "thank everyone for coming"
+     ],
+     "correct": "finish cooking",
+     "feedback": "The timing words do the work: BEFORE the guests arrived, dinner still needed to be finished cooking. Washing the dinner dishes, putting away leftovers, and thanking guests all happen during or after the meal."
+    },
+    {
+     "prompt": "24. He whispered his answer so that ———.",
+     "options": [
+      "everyone in the hall could hear him clearly",
+      "the teacher would repeat the question",
+      "his voice would echo off the walls",
+      "the baby sleeping nearby would not wake up"
+     ],
+     "correct": "the baby sleeping nearby would not wake up",
+     "feedback": "SO THAT names the purpose. People whisper to keep quiet — the purpose that fits is not waking the sleeping baby. Being heard clearly and making his voice echo are reasons to shout, not whisper."
+    },
+    {
+     "prompt": "25. Tom kept his umbrella by the door all week because the weather forecast ———.",
+     "options": [
+      "called for rain every day",
+      "promised sunshine every day",
+      "said nothing about the weather",
+      "warned of a heat wave"
+     ],
+     "correct": "called for rain every day",
+     "feedback": "BECAUSE gives the reason for keeping an umbrella handy all week: rain was expected every day. Sunshine and a heat wave would be reasons to leave the umbrella behind."
+    },
+    {
+     "prompt": "26. The old sailor could read the sky the way other people read a book, and long before any clouds appeared, he warned the crew that ———.",
+     "options": [
+      "the trip would be calm and sunny",
+      "a storm was on its way",
+      "they had nothing to worry about",
+      "the stars would be bright that night"
+     ],
+     "correct": "a storm was on its way",
+     "feedback": "A lifetime of watching the sky is a lifetime of learning its patterns — the blank asks what that experience lets the sailor do: predict the storm before there are any visible signs of it."
+    }
+   ]
+  },
+  {
+   "id": "isee-vr-set-12",
+   "section": "Verbal Reasoning (VR)",
+   "title": "Luke ISEE Lower — Verbal Reasoning — Set 12",
+   "subtitle": "ISEE Lower — synonyms & sentence completion (extra stock)",
+   "questions": [
+    {
+     "prompt": "1. The word WANDER means most nearly —",
+     "options": [
+      "roam",
+      "hurry",
+      "march",
+      "rest"
+     ],
+     "correct": "roam",
+     "feedback": "To wander is to roam — to move about without a fixed plan or destination. Marching is walking in an organized way, and hurrying is the opposite of wandering's slow, aimless pace."
+    },
+    {
+     "prompt": "2. The word STROLL means most nearly —",
+     "options": [
+      "run",
+      "walk slowly",
+      "crawl",
+      "march"
+     ],
+     "correct": "walk slowly",
+     "feedback": "To stroll is to walk slowly and in a relaxed way, usually for pleasure. Running, crawling, and marching are all very different ways of moving."
+    },
+    {
+     "prompt": "3. The word SPRINT means most nearly —",
+     "options": [
+      "walk slowly",
+      "skip",
+      "run very fast",
+      "tiptoe"
+     ],
+     "correct": "run very fast",
+     "feedback": "To sprint is to run very fast, usually for a short distance. Tiptoeing and walking slowly are quiet, careful ways of moving — the opposite of a sprint."
+    },
+    {
+     "prompt": "4. The word DISAPPEAR means most nearly —",
+     "options": [
+      "appear",
+      "hide",
+      "melt",
+      "vanish"
+     ],
+     "correct": "vanish",
+     "feedback": "To disappear is to vanish — to go completely out of sight. Appear is the exact opposite, and hiding means someone chose to stay out of sight on purpose."
+    },
+    {
+     "prompt": "5. The word EAGER means most nearly —",
+     "options": [
+      "enthusiastic",
+      "reluctant",
+      "weary",
+      "nervous"
+     ],
+     "correct": "enthusiastic",
+     "feedback": "An eager person is enthusiastic — excited and looking forward to something. A reluctant person does not want to do it at all, which is the opposite of eager."
+    },
+    {
+     "prompt": "6. The word MASSIVE means most nearly —",
+     "options": [
+      "tiny",
+      "huge",
+      "heavy",
+      "round"
+     ],
+     "correct": "huge",
+     "feedback": "Massive means huge — very large and heavy-looking. Heavy is the trap: a small stone can be heavy for its size, but only something enormous is massive."
+    },
+    {
+     "prompt": "7. The word ORDINARY means most nearly —",
+     "options": [
+      "strange",
+      "special",
+      "usual",
+      "rare"
+     ],
+     "correct": "usual",
+     "feedback": "Ordinary means usual — normal and everyday, nothing out of the ordinary. Strange, special, and rare all describe things that stand out from the usual."
+    },
+    {
+     "prompt": "8. The word SCATTER means most nearly —",
+     "options": [
+      "gather",
+      "stack",
+      "hide",
+      "spread out"
+     ],
+     "correct": "spread out",
+     "feedback": "To scatter is to spread out in many directions, like seeds scattered on the ground. Gathering is the exact opposite — bringing things together."
+    },
+    {
+     "prompt": "9. The word CERTAIN means most nearly —",
+     "options": [
+      "sure",
+      "doubtful",
+      "possible",
+      "unknown"
+     ],
+     "correct": "sure",
+     "feedback": "To be certain is to be sure — completely convinced, with no doubt at all. Possible only means something might be true, which is far weaker than certain."
+    },
+    {
+     "prompt": "10. The word MODERN means most nearly —",
+     "options": [
+      "ancient",
+      "new",
+      "old-fashioned",
+      "future"
+     ],
+     "correct": "new",
+     "feedback": "Modern means new — belonging to the present time. Ancient and old-fashioned belong to the past, and the future has not happened yet."
+    },
+    {
+     "prompt": "11. The word CHEERFUL means most nearly —",
+     "options": [
+      "gloomy",
+      "tired",
+      "happy",
+      "nervous"
+     ],
+     "correct": "happy",
+     "feedback": "A cheerful person is happy and in good spirits. Gloomy is the opposite mood, and being tired or nervous says nothing about happiness."
+    },
+    {
+     "prompt": "12. The word RUDE means most nearly —",
+     "options": [
+      "polite",
+      "shy",
+      "quiet",
+      "impolite"
+     ],
+     "correct": "impolite",
+     "feedback": "Rude means impolite — not having good manners. Polite is the exact opposite, and a person can be shy or quiet while still being perfectly polite."
+    },
+    {
+     "prompt": "13. The word FILTHY means most nearly —",
+     "options": [
+      "very dirty",
+      "slightly dusty",
+      "spotless",
+      "wet"
+     ],
+     "correct": "very dirty",
+     "feedback": "Filthy means very dirty — completely covered in dirt. Slightly dusty is only a little dirty, and spotless is the exact opposite: perfectly clean."
+    },
+    {
+     "prompt": "14. Even though Leo had never cooked a meal before, the dinner he made ———.",
+     "options": [
+      "burned before it reached the table",
+      "tasted delicious to everyone at the table",
+      "had to be thrown away",
+      "sent his guests to a restaurant instead"
+     ],
+     "correct": "tasted delicious to everyone at the table",
+     "feedback": "EVEN THOUGH is a contrast signal: the second half must go AGAINST what the first half suggests. A first-time cook makes you expect a disaster — the contrast is that the dinner tasted delicious."
+    },
+    {
+     "prompt": "15. Although the museum was small, it ———.",
+     "options": [
+      "had only a few paintings",
+      "could be seen in ten minutes",
+      "held treasures from all over the world",
+      "was easy to walk past without noticing"
+     ],
+     "correct": "held treasures from all over the world",
+     "feedback": "ALTHOUGH sets up a contrast with 'small': in spite of its size, the museum held treasures from all over the world. Having only a few paintings would agree with 'small,' not contrast with it."
+    },
+    {
+     "prompt": "16. Despite the heavy traffic, the ambulance ———.",
+     "options": [
+      "arrived an hour late",
+      "was stuck for the whole afternoon",
+      "had to turn back",
+      "reached the hospital in eight minutes"
+     ],
+     "correct": "reached the hospital in eight minutes",
+     "feedback": "DESPITE means the result goes against the obstacle. Heavy traffic makes you expect a long delay — the contrast is that the ambulance got through in eight minutes anyway."
+    },
+    {
+     "prompt": "17. For twenty summers, the same ice-cream truck had come down Maple Street at four o'clock, and the children always ran out with their coins. When four o'clock came on the first day of summer, Mrs. Alvarez ———.",
+     "options": [
+      "expected to hear the truck's music and see the children run out",
+      "was surprised to learn that children lived on the street",
+      "expected the street to stay empty all afternoon",
+      "wondered what an ice-cream truck was"
+     ],
+     "correct": "expected to hear the truck's music and see the children run out",
+     "feedback": "Twenty summers of the same pattern — the blank asks what that pattern lets Mrs. Alvarez do: predict that the same thing will happen again at four o'clock."
+    },
+    {
+     "prompt": "18. Because the snow had melted into the soil all spring, the farmers' fields ———.",
+     "options": [
+      "were too dry for any crops",
+      "were rich and ready for planting",
+      "froze solid in June",
+      "had to be watered every hour"
+     ],
+     "correct": "were rich and ready for planting",
+     "feedback": "BECAUSE gives the cause — a spring of melting snow soaking into the soil — so the effect follows from it: fields full of moisture, rich and ready for planting. Dry fields would come from a lack of water, the opposite cause."
+    },
+    {
+     "prompt": "19. A habitat is the place where a plant or animal naturally lives, so the pond is the frog's ———.",
+     "options": [
+      "predator",
+      "offspring",
+      "habitat",
+      "camouflage"
+     ],
+     "correct": "habitat",
+     "feedback": "The first half of the sentence DEFINES the word: a habitat is the place where a plant or animal lives. The pond is where the frog lives, so the pond is the frog's habitat. A predator hunts the frog; offspring are its young."
+    },
+    {
+     "prompt": "20. The vase was so ——— that a single bump could shatter it.",
+     "options": [
+      "sturdy",
+      "heavy",
+      "colorful",
+      "fragile"
+     ],
+     "correct": "fragile",
+     "feedback": "The clue is 'a single bump could shatter it' — only something fragile breaks that easily. Sturdy is the opposite: something sturdy would survive a bump."
+    },
+    {
+     "prompt": "21. Since the concert hall was completely full, the ushers ———.",
+     "options": [
+      "turned away the people still waiting outside",
+      "opened the doors for more guests",
+      "sold tickets to the crowd outside",
+      "found seats for everyone who came"
+     ],
+     "correct": "turned away the people still waiting outside",
+     "feedback": "SINCE gives the cause: the hall was COMPLETELY full, so there was nowhere for anyone else to sit. Every other answer lets more people in, which a full hall makes impossible."
+    },
+    {
+     "prompt": "22. The cake looked plain on the outside, but its flavor was ———.",
+     "options": [
+      "dull and forgettable",
+      "rich and delicious",
+      "dry and crumbly",
+      "exactly as expected"
+     ],
+     "correct": "rich and delicious",
+     "feedback": "BUT contrasts with 'looked plain': despite its ordinary appearance, the flavor was rich and delicious. Dull, dry, and exactly-as-expected answers all agree with 'plain' instead of contrasting with it."
+    },
+    {
+     "prompt": "23. The librarian slipped a bookmark into her book so that ———.",
+     "options": [
+      "the book would become longer",
+      "no one else would ever read it",
+      "she could find her place again later",
+      "the pages would turn by themselves"
+     ],
+     "correct": "she could find her place again later",
+     "feedback": "SO THAT names the purpose of an action. A bookmark has exactly one job: marking your place so you can find it again later."
+    },
+    {
+     "prompt": "24. After months of practice, the school choir was finally ready to ———.",
+     "options": [
+      "learn its very first song",
+      "meet for the very first time",
+      "choose a song to practice",
+      "perform for the whole school"
+     ],
+     "correct": "perform for the whole school",
+     "feedback": "Months of practice come AFTER choosing a song and learning it — the thing a choir is finally ready for at the end of all that work is to perform. The other answers are all first steps, not final ones."
+    },
+    {
+     "prompt": "25. The puppy hid under the bed and trembled whenever thunder sounded, because it was ——— of storms.",
+     "options": [
+      "frightened",
+      "fond",
+      "curious",
+      "proud"
+     ],
+     "correct": "frightened",
+     "feedback": "Hiding and trembling are signs of fear, and BECAUSE asks for the reason: the puppy was frightened of storms. Fond means liking something — a puppy fond of storms would run to the window, not hide from it."
+    },
+    {
+     "prompt": "26. The ancient map was so faded that the explorers could barely ——— the names of the rivers.",
+     "options": [
+      "give up",
+      "make out",
+      "look after",
+      "put off"
+     ],
+     "correct": "make out",
+     "feedback": "To 'make out' something faded is to just barely manage to see or read it — exactly what 'could barely' sets up. The explorers were still trying to read the names, not giving up on them."
+    }
+   ]
   }
  ]
 }

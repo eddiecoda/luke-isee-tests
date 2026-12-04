@@ -21,7 +21,21 @@ const SET_MINUTES = {
   "isee-common-vocab-2": 15,
   "isee-common-vocab-3": 15,
   "isee-qr-set-7": 15,
-  "isee-ma-set-8": 15
+  "isee-ma-set-8": 15,
+  "isee-qr-set-8": 15,
+  "isee-qr-set-9": 15,
+  "isee-vr-set-11": 15,
+  "isee-vr-set-12": 15,
+  "isee-vr-set-9": 15,
+  "isee-vr-set-10": 15,
+  "isee-ma-set-9": 15,
+  "isee-ma-set-10": 15,
+  "isee-ma-set-11": 15,
+  "isee-ma-set-12": 15,
+  "isee-ma-set-13": 15,
+  "isee-common-vocab-4": 15,
+  "isee-common-vocab-5": 15,
+  "isee-common-vocab-6": 15
 };
 
 let DATA = null, currentSet = null, currentQuestions = [], idx = 0, score = 0, answers = [];
