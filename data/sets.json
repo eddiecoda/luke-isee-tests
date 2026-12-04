@@ -5584,6 +5584,289 @@
      "feedback": "To 'make out' something faded is to just barely manage to see or read it — exactly what 'could barely' sets up. The explorers were still trying to read the names, not giving up on them."
     }
    ]
+  },
+  {
+   "id": "isee-common-vocab-7",
+   "section": "Common Vocab",
+   "title": "Luke ISEE Lower — Common Vocab Test 7",
+   "subtitle": "ISEE Lower — common vocabulary, means most nearly (replacement for Test 6)",
+   "questions": [
+    {
+     "prompt": "1. The word FATHOM means most nearly —",
+     "options": [
+      "understand",
+      "imitate",
+      "avoid",
+      "celebrate"
+     ],
+     "correct": "understand",
+     "feedback": "To fathom is to understand — to make sense of something that is hard to grasp at first."
+    },
+    {
+     "prompt": "2. The word FLEE means most nearly —",
+     "options": [
+      "surrender",
+      "escape",
+      "wander",
+      "follow"
+     ],
+     "correct": "escape",
+     "feedback": "To flee is to escape — to run away quickly from danger."
+    },
+    {
+     "prompt": "3. The word FORGE means most nearly —",
+     "options": [
+      "melt",
+      "destroy",
+      "create",
+      "polish"
+     ],
+     "correct": "create",
+     "feedback": "To forge is to create or make something by effort, the way a blacksmith forges a tool from hot metal."
+    },
+    {
+     "prompt": "4. The word GRIM means most nearly —",
+     "options": [
+      "cheerful",
+      "gentle",
+      "playful",
+      "gloomy"
+     ],
+     "correct": "gloomy",
+     "feedback": "Grim means gloomy — dark, serious, and stern, like a grim warning."
+    },
+    {
+     "prompt": "5. The word HARSH means most nearly —",
+     "options": [
+      "severe",
+      "gentle",
+      "smooth",
+      "quiet"
+     ],
+     "correct": "severe",
+     "feedback": "Harsh means severe and rough — harsh weather is bitterly cold, and a harsh voice sounds sharp and unkind."
+    },
+    {
+     "prompt": "6. The word IDEAL means most nearly —",
+     "options": [
+      "flawed",
+      "perfect",
+      "common",
+      "actual"
+     ],
+     "correct": "perfect",
+     "feedback": "Ideal means perfect — exactly right in every way, like the ideal day for a picnic."
+    },
+    {
+     "prompt": "7. The word ILLUSTRATION means most nearly —",
+     "options": [
+      "a written summary",
+      "a type of frame",
+      "a picture or drawing",
+      "a chapter heading"
+     ],
+     "correct": "a picture or drawing",
+     "feedback": "An illustration is a picture or drawing that helps explain or decorate a book."
+    },
+    {
+     "prompt": "8. The word IMPRESS means most nearly —",
+     "options": [
+      "disappoint",
+      "bore",
+      "confuse",
+      "fill with admiration"
+     ],
+     "correct": "fill with admiration",
+     "feedback": "To impress is to fill someone with admiration — a great performance impresses the audience."
+    },
+    {
+     "prompt": "9. The word INCIDENT means most nearly —",
+     "options": [
+      "an event",
+      "a planned celebration",
+      "a long journey",
+      "a daily routine"
+     ],
+     "correct": "an event",
+     "feedback": "An incident is an event — something that happens, often something unusual or important."
+    },
+    {
+     "prompt": "10. The word INDIGNANT means most nearly —",
+     "options": [
+      "delighted",
+      "outraged",
+      "ashamed",
+      "calm"
+     ],
+     "correct": "outraged",
+     "feedback": "Indignant means outraged — filled with anger at something unfair."
+    },
+    {
+     "prompt": "11. The word INFER means most nearly —",
+     "options": [
+      "say plainly",
+      "ignore the facts",
+      "conclude from clues",
+      "prove wrong"
+     ],
+     "correct": "conclude from clues",
+     "feedback": "To infer is to conclude from clues — to figure something out from the evidence instead of being told directly."
+    },
+    {
+     "prompt": "12. The word INFLUENCE means most nearly —",
+     "options": [
+      "obey",
+      "ignore",
+      "prevent",
+      "affect"
+     ],
+     "correct": "affect",
+     "feedback": "To influence is to affect how someone thinks or acts — friends can influence the games you choose."
+    },
+    {
+     "prompt": "13. The word INTENSE means most nearly —",
+     "options": [
+      "extreme",
+      "mild",
+      "weak",
+      "brief"
+     ],
+     "correct": "extreme",
+     "feedback": "Intense means extreme — very strong or great, like intense heat or intense excitement."
+    },
+    {
+     "prompt": "14. The word INTERPRET means most nearly —",
+     "options": [
+      "copy word for word",
+      "explain the meaning",
+      "hide",
+      "ignore"
+     ],
+     "correct": "explain the meaning",
+     "feedback": "To interpret is to explain the meaning of something, like interpreting a poem or a set of directions."
+    },
+    {
+     "prompt": "15. The word INVESTIGATE means most nearly —",
+     "options": [
+      "cover up",
+      "guess at",
+      "look into carefully",
+      "announce quickly"
+     ],
+     "correct": "look into carefully",
+     "feedback": "To investigate is to look into something carefully to find out the truth."
+    },
+    {
+     "prompt": "16. The word INVISIBLE means most nearly —",
+     "options": [
+      "very tiny",
+      "perfectly clear",
+      "silent",
+      "unable to be seen"
+     ],
+     "correct": "unable to be seen",
+     "feedback": "Invisible means unable to be seen — the wind is invisible, but you can feel it."
+    },
+    {
+     "prompt": "17. The word JEST means most nearly —",
+     "options": [
+      "joke",
+      "a serious warning",
+      "an insult",
+      "a command"
+     ],
+     "correct": "joke",
+     "feedback": "A jest is a joke — something said or done to make people laugh."
+    },
+    {
+     "prompt": "18. The word LACK means most nearly —",
+     "options": [
+      "have plenty",
+      "be without",
+      "search for",
+      "give away"
+     ],
+     "correct": "be without",
+     "feedback": "To lack is to be without something needed — a plant that lacks water will wilt."
+    },
+    {
+     "prompt": "19. The word LAG means most nearly —",
+     "options": [
+      "race ahead",
+      "keep pace",
+      "fall behind",
+      "leap forward"
+     ],
+     "correct": "fall behind",
+     "feedback": "To lag is to fall behind — to move more slowly than the others."
+    },
+    {
+     "prompt": "20. The word LECTURE means most nearly —",
+     "options": [
+      "a short note",
+      "a group discussion",
+      "a written test",
+      "a teaching speech"
+     ],
+     "correct": "a teaching speech",
+     "feedback": "A lecture is a teaching speech — a talk given to teach a class about a subject."
+    },
+    {
+     "prompt": "21. The word LEISURE means most nearly —",
+     "options": [
+      "free time",
+      "hard work",
+      "deep sleep",
+      "a busy schedule"
+     ],
+     "correct": "free time",
+     "feedback": "Leisure is free time — time when you are not working and can relax."
+    },
+    {
+     "prompt": "22. The word LEND means most nearly —",
+     "options": [
+      "keep forever",
+      "give temporarily",
+      "take back",
+      "buy"
+     ],
+     "correct": "give temporarily",
+     "feedback": "To lend is to give something temporarily — the owner expects it back, like lending a friend a book."
+    },
+    {
+     "prompt": "23. The word LIBERTY means most nearly —",
+     "options": [
+      "duty",
+      "silence",
+      "freedom",
+      "permission"
+     ],
+     "correct": "freedom",
+     "feedback": "Liberty means freedom — the right and power to act and think as you choose."
+    },
+    {
+     "prompt": "24. The word LOCAL means most nearly —",
+     "options": [
+      "distant",
+      "foreign",
+      "worldwide",
+      "nearby"
+     ],
+     "correct": "nearby",
+     "feedback": "Local means nearby — belonging to the area close around you, like a local park."
+    },
+    {
+     "prompt": "25. The word LUXURY means most nearly —",
+     "options": [
+      "expensive comfort",
+      "a necessity",
+      "a bargain",
+      "hard work"
+     ],
+     "correct": "expensive comfort",
+     "feedback": "A luxury is an expensive comfort — something enjoyable that you do not truly need, like a fancy dessert."
+    }
+   ]
   }
  ]
 }

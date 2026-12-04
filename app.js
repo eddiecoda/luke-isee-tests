@@ -35,7 +35,8 @@ const SET_MINUTES = {
   "isee-ma-set-13": 15,
   "isee-common-vocab-4": 15,
   "isee-common-vocab-5": 15,
-  "isee-common-vocab-6": 15
+  "isee-common-vocab-6": 15,
+  "isee-common-vocab-7": 15
 };
 
 let DATA = null, currentSet = null, currentQuestions = [], idx = 0, score = 0, answers = [];
