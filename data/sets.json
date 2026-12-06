@@ -5867,6 +5867,289 @@
      "feedback": "A luxury is an expensive comfort — something enjoyable that you do not truly need, like a fancy dessert."
     }
    ]
+  },
+  {
+   "id": "isee-common-vocab-8",
+   "section": "Common Vocab",
+   "title": "Luke ISEE Lower — Common Vocab Test 8",
+   "subtitle": "ISEE Lower — common vocabulary, means most nearly (replacement for Test 7)",
+   "questions": [
+    {
+     "prompt": "1. The word INDIGNANT means most nearly —",
+     "options": [
+      "outraged",
+      "pleased",
+      "proud",
+      "sleepy"
+     ],
+     "correct": "outraged",
+     "feedback": "Indignant means outraged — filled with anger at something unfair, like being blamed for something you did not do."
+    },
+    {
+     "prompt": "2. The word JEST means most nearly —",
+     "options": [
+      "a command",
+      "joke",
+      "a warning",
+      "a promise"
+     ],
+     "correct": "joke",
+     "feedback": "A jest is a joke — something said or done in fun to make people laugh, not meant seriously."
+    },
+    {
+     "prompt": "3. The word LEISURE means most nearly —",
+     "options": [
+      "hard work",
+      "a tight deadline",
+      "free time",
+      "a long trip"
+     ],
+     "correct": "free time",
+     "feedback": "Leisure is free time — time away from work and chores when you can relax or do what you enjoy."
+    },
+    {
+     "prompt": "4. The word MAGNIFICENT means most nearly —",
+     "options": [
+      "plain",
+      "tiny",
+      "ordinary",
+      "splendid"
+     ],
+     "correct": "splendid",
+     "feedback": "Magnificent means splendid — grand and impressive, like a magnificent castle on a hill."
+    },
+    {
+     "prompt": "5. The word MAR means most nearly —",
+     "options": [
+      "spoil",
+      "polish",
+      "improve",
+      "decorate"
+     ],
+     "correct": "spoil",
+     "feedback": "To mar is to spoil or damage the appearance of something — one deep scratch can mar a polished table."
+    },
+    {
+     "prompt": "6. The word MARVELOUS means most nearly —",
+     "options": [
+      "frightening",
+      "wonderful",
+      "confusing",
+      "tiring"
+     ],
+     "correct": "wonderful",
+     "feedback": "Marvelous means wonderful — causing great wonder or delight, like a marvelous surprise."
+    },
+    {
+     "prompt": "7. The word MATURE means most nearly —",
+     "options": [
+      "childish",
+      "careless",
+      "fully grown",
+      "noisy"
+     ],
+     "correct": "fully grown",
+     "feedback": "Mature means fully grown or developed — a mature tree, or acting grown-up and responsible."
+    },
+    {
+     "prompt": "8. The word MEEK means most nearly —",
+     "options": [
+      "bold",
+      "loud",
+      "proud",
+      "mild and gentle"
+     ],
+     "correct": "mild and gentle",
+     "feedback": "Meek means mild and gentle — quiet and not pushing back, like a meek puppy that lets the bigger dogs eat first."
+    },
+    {
+     "prompt": "9. The word MERCY means most nearly —",
+     "options": [
+      "kindness to someone in your power",
+      "strict punishment",
+      "a fair trade",
+      "great speed"
+     ],
+     "correct": "kindness to someone in your power",
+     "feedback": "Mercy is kindness or forgiveness shown to someone you could punish — the judge showed mercy and gave a lighter sentence."
+    },
+    {
+     "prompt": "10. The word MIGHTY means most nearly —",
+     "options": [
+      "weak",
+      "very powerful",
+      "tiny",
+      "gentle"
+     ],
+     "correct": "very powerful",
+     "feedback": "Mighty means very powerful or strong — a mighty river can carve a canyon."
+    },
+    {
+     "prompt": "11. The word MISCHIEVOUS means most nearly —",
+     "options": [
+      "well-behaved",
+      "sleepy",
+      "playfully naughty",
+      "honest"
+     ],
+     "correct": "playfully naughty",
+     "feedback": "Mischievous means playfully naughty — fond of harmless tricks, like a mischievous grin before a prank."
+    },
+    {
+     "prompt": "12. The word MISSION means most nearly —",
+     "options": [
+      "a short rest",
+      "a secret hideout",
+      "a type of game",
+      "a special task"
+     ],
+     "correct": "a special task",
+     "feedback": "A mission is a special task or job someone is sent to do, like a rescue mission."
+    },
+    {
+     "prompt": "13. The word MOCK means most nearly —",
+     "options": [
+      "make fun of",
+      "praise",
+      "help",
+      "admire"
+     ],
+     "correct": "make fun of",
+     "feedback": "To mock is to make fun of someone in a mean way, or to imitate them to tease them."
+    },
+    {
+     "prompt": "14. The word MONSTROUS means most nearly —",
+     "options": [
+      "tiny and cute",
+      "huge and frightening",
+      "perfectly normal",
+      "quiet and calm"
+     ],
+     "correct": "huge and frightening",
+     "feedback": "Monstrous means huge and frightening, like a monster — a monstrous wave towered over the ship."
+    },
+    {
+     "prompt": "15. The word MORAL means most nearly —",
+     "options": [
+      "dishonest",
+      "careless",
+      "honest and good",
+      "greedy"
+     ],
+     "correct": "honest and good",
+     "feedback": "Moral means honest and good — concerned with right and wrong behavior."
+    },
+    {
+     "prompt": "16. The word MORTAL means most nearly —",
+     "options": [
+      "a god",
+      "a machine",
+      "a legend",
+      "a human being"
+     ],
+     "correct": "a human being",
+     "feedback": "A mortal is a human being — someone who will one day die, unlike the immortal gods in myths."
+    },
+    {
+     "prompt": "17. The word NATIVE means most nearly —",
+     "options": [
+      "born in a place",
+      "foreign",
+      "temporary",
+      "imported"
+     ],
+     "correct": "born in a place",
+     "feedback": "Native means born in a place, or belonging to a place by birth — a native of New Jersey."
+    },
+    {
+     "prompt": "18. The word NECESSITY means most nearly —",
+     "options": [
+      "a luxury",
+      "something that is needed",
+      "a decoration",
+      "a rare gift"
+     ],
+     "correct": "something that is needed",
+     "feedback": "A necessity is something that is needed — food and water are necessities, not luxuries."
+    },
+    {
+     "prompt": "19. The word NOTIFY means most nearly —",
+     "options": [
+      "hide from",
+      "ask permission",
+      "tell or inform",
+      "wait for"
+     ],
+     "correct": "tell or inform",
+     "feedback": "To notify is to tell or inform someone about something — the school will notify parents about the snow day."
+    },
+    {
+     "prompt": "20. The word NUTRITIOUS means most nearly —",
+     "options": [
+      "harmful to eat",
+      "full of flavor only",
+      "empty of value",
+      "good for the body"
+     ],
+     "correct": "good for the body",
+     "feedback": "Nutritious means good for the body — food that is nutritious gives you the vitamins and energy you need."
+    },
+    {
+     "prompt": "21. The word OATH means most nearly —",
+     "options": [
+      "a solemn promise",
+      "a casual guess",
+      "a written story",
+      "a quiet thought"
+     ],
+     "correct": "a solemn promise",
+     "feedback": "An oath is a solemn promise — a serious vow, like the oath a witness takes in court."
+    },
+    {
+     "prompt": "22. The word OBJECTIVE means most nearly —",
+     "options": [
+      "a personal feeling",
+      "a goal or aim",
+      "a wild guess",
+      "a hidden secret"
+     ],
+     "correct": "a goal or aim",
+     "feedback": "An objective is a goal or aim — the thing you are working toward, like finishing the race."
+    },
+    {
+     "prompt": "23. The word OFFICIAL means most nearly —",
+     "options": [
+      "unofficial",
+      "secret",
+      "approved by authority",
+      "made-up"
+     ],
+     "correct": "approved by authority",
+     "feedback": "Official means approved by authority — an official rule comes from the people in charge."
+    },
+    {
+     "prompt": "24. The word OUTLINE means most nearly —",
+     "options": [
+      "a full detailed copy",
+      "a final answer",
+      "a decorated border",
+      "a brief sketch of the main points"
+     ],
+     "correct": "a brief sketch of the main points",
+     "feedback": "An outline is a brief sketch of the main points — a plan listing the big ideas before you write."
+    },
+    {
+     "prompt": "25. The word OVERLOOK means most nearly —",
+     "options": [
+      "fail to notice",
+      "stare at closely",
+      "examine carefully",
+      "point out"
+     ],
+     "correct": "fail to notice",
+     "feedback": "To overlook is to fail to notice something — he overlooked the small print at the bottom of the page."
+    }
+   ]
   }
  ]
 }
